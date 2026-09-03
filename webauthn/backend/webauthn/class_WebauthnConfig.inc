@@ -51,6 +51,30 @@ class webauthnConfig extends multiPluginSection
             ),
             ['android-key','fido-u2f','packed']
           ),
+          new StringAttribute(
+            _('Relying party ID'), _('Domain that new registrations are bound to. Leave empty to use the request host name.'),
+            'fdWebauthnRpId', FALSE,
+            ''
+          ),
+          /* The WebAuthn specification (section 14.6.1) forbids personally
+           * identifying information in the user handle, because authenticators
+           * may reveal the user handle without user verification. uid and mail
+           * are therefore not offered. */
+          new SelectAttribute(
+            _('User handle'), _('User attribute stored in new registrations as the WebAuthn user handle.'),
+            'fdWebauthnUserHandle', TRUE,
+            ['dn', 'entryUUID'], 'dn'
+          ),
+          new BooleanAttribute(
+            _('Resident key'), _('Require new registrations to be passkeys.'),
+            'fdWebauthnResidentKey', FALSE,
+            FALSE
+          ),
+          new SelectAttribute(
+            _('User verification'), _('Whether the user must confirm each use of a credential with a PIN or a biometric.'),
+            'fdWebauthnUserVerification', TRUE,
+            ['preferred', 'required', 'discouraged'], 'preferred'
+          ),
         ]
       ],
       'totp' => [
