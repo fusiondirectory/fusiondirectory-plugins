@@ -260,3 +260,23 @@ objectclass ( 1.3.6.1.4.1.38414.88.18.1 NAME 'fdSupannPriveAdressePostale'
   DESC 'FusionDirectory - Supann Prive AdressePostale objectClass'
   MUST ( fdSupannName $ fdSupannLabel )
   MAY ( description ))
+
+objectclass ( 1.3.6.1.4.1.38414.88.19.1 NAME 'fdSupannObjectCMSType'
+  DESC 'FusionDirectory - Supann CMS Type objectClass'
+  MUST ( fdSupannName $ fdSupannLabel )
+  MAY ( description ))
+
+objectclass ( 1.3.6.1.4.1.38414.88.20.1 NAME 'fdSupannObjectCMSSource'
+  DESC 'FusionDirectory - Supann CMS Source objectClass'
+  MUST ( fdSupannName $ fdSupannLabel )
+  MAY ( description ))
+
+objectclass ( 1.3.6.1.4.1.38414.88.21.1 NAME 'fdSupannObjectCMSFormat'
+  DESC 'FusionDirectory - Supann CMS Format objectClass'
+  MUST ( fdSupannName $ fdSupannLabel )
+  MAY ( description ))
+
+objectclass ( 1.3.6.1.4.1.38414.88.22.1 NAME 'fdSupannObjectCMSAppDomain'
+  DESC 'FusionDirectory - Supann CMS Application Domain objectClass'
+  MUST ( fdSupannName $ fdSupannLabel )
+  MAY ( description ))
