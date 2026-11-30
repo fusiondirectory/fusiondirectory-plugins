@@ -325,7 +325,7 @@ class supannAccount extends simplePlugin
     global $config;
 
     /* supannMailPrive */
-    $mailPriveTypes = static::getSupannObjects(
+    $mailPriveTypes = supann::getSupannObjects(
       'fdSupannPriveMailRDN',
       'fdSupannPriveMail',
       'supannPriveMail'
@@ -336,7 +336,7 @@ class supannAccount extends simplePlugin
     );
 
     /* supannTelephonePrive */
-    $telephonePriveTypes = static::getSupannObjects(
+    $telephonePriveTypes = supann::getSupannObjects(
       'fdSupannPriveTelephoneRDN',
       'fdSupannPriveTelephone',
       'supannPriveTelephone'
@@ -347,7 +347,7 @@ class supannAccount extends simplePlugin
     );
 
     /* supannAdressePostalePrivee */
-    $adressePostalePriveeTypes = static::getSupannObjects(
+    $adressePostalePriveeTypes = supann::getSupannObjects(
       'fdSupannPriveAdressePostaleRDN',
       'fdSupannPriveAdressePostale',
       'supannPriveAdressePostale'
@@ -441,26 +441,6 @@ class supannAccount extends simplePlugin
     asort($civilite);
 
     return $civilite;
-  }
-
-  static function getSupannObjects (string $rdn, string $objectClass, string $class): array
-  {
-    global $config, $ui;
-
-    $ldap = $config->get_ldap_link();
-    $ldap->cd(get_ou($rdn).$config->current['BASE']);
-
-    $objects = [];
-    $ldap->search("(objectClass=$objectClass)", ['fdSupannName','fdSupannLabel'], 'subtree');
-    while ($attrs = $ldap->fetch()) {
-      if (!preg_match('/r/', $ui->get_permissions($attrs['dn'], "$class/$class", 'fdSupannLabel'))) {
-        continue;
-      }
-      $objects[$attrs['fdSupannName'][0]] = $attrs['fdSupannLabel'][0];
-    }
-
-    asort($objects);
-    return $objects;
   }
 
   static function getConsentObjects (): array

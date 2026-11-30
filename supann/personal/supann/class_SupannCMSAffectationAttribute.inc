@@ -24,18 +24,37 @@ class SupannCMSAffectationAttribute extends SupannCompositeAttribute
 {
   function __construct ($label, $description, $ldapName, $acl = '')
   {
+    // CMS Types
+    $supannCMSTypes = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSType',
+      'supannObjectCMSType'
+    );
+
+    // CMS Sources
+    $supannCMSSources = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSSource',
+      'supannObjectCMSSource'
+    );
+
+    // CMS Format
+    $supannCMSFormats = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSFormat',
+      'supannObjectCMSFormat'
+    );
+
     global $config;
     $types      = [];
     $typeLabels = [];
-    foreach ($config->get_cfg_value('SupannCMSTypes', []) as $supannCMSType) {
-      list($type, $label) = explode(';', $supannCMSType);
+    foreach ($supannCMSTypes as $type => $label) {
       $types[]      = $type;
       $typeLabels[] = $label;
     }
     $formats      = [];
     $formatLabels = [];
-    foreach ($config->get_cfg_value('SupannCMSFormats', ['MIFARE:XLSB;Mifare XLSB']) as $supannCMSFormat) {
-      list($format, $label) = explode(';', $supannCMSFormat);
+    foreach ($supannCMSFormats as $format => $label) {
       $formats[]      = $format;
       $formatLabels[] = $label;
     }
@@ -63,7 +82,7 @@ class SupannCMSAffectationAttribute extends SupannCompositeAttribute
       new SelectAttribute(
         _('Source'), _('Card managing system and establishment'),
         'supannCMSSource_source_'.$ldapName, FALSE,
-        $config->get_cfg_value('supannCMSSources', [])
+        $supannCMSSources
       ),
       new GeneralizedTimeDateAttribute(
         _('End date'), _('End of validity date, if any'),

@@ -41,10 +41,10 @@ class supannObjectCMSManagement extends management
         'plPriority'    => 0,
         'plManages'     => [
           'supannObjectCMSType',
-          'supannObjectCMSSource'
+          'supannObjectCMSSource',
+          'supannObjectCMSFormat',
+          'supannObjectCMSAppDomain',
           ]
         ];
   }
 }
-
-

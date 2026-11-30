@@ -50,9 +50,7 @@ class supannObjectCMSSource extends simplePlugin
           new BaseSelectorAttribute(get_ou('SupannCMSRDN')),
           new StringAttribute(
             _('Source'), _('Multi service card possible sources, with format system@domain'),
-            'fdSupannName', TRUE,
-            '', '',
-            '/^.+@.+$/', 'unicampus@univ.example.com'
+            'fdSupannName', TRUE, '', '', '/^.+\@.+$/', 'unicampus@univ.example.com'
           ),
           new StringAttribute(
             _('Label'), _('The label of this Supann CMS Source'),
