@@ -153,4 +153,29 @@ class supann
 
     return $result;
   }
+
+  static function getSupannObjects (string $rdn, string $objectClass, string $class): array
+  {
+    global $config, $ui;
+
+    // Only process if $ui is set
+    if (isset($ui)) {
+      $ldap = $config->get_ldap_link();
+      $ldap->cd(get_ou($rdn).$config->current['BASE']);
+
+      $objects = [];
+      $ldap->search("(objectClass=$objectClass)", ['fdSupannName','fdSupannLabel'], 'subtree');
+      while ($attrs = $ldap->fetch()) {
+        if (!preg_match('/r/', $ui->get_permissions($attrs['dn'], "$class/$class", 'fdSupannLabel'))) {
+          continue;
+        }
+        $objects[$attrs['fdSupannName'][0]] = $attrs['fdSupannLabel'][0];
+      }
+
+      asort($objects);
+      return $objects;
+    } else {
+      return [];
+    }
+  }
 }

@@ -27,8 +27,22 @@ class SupannCMSAppAffectationAttribute extends SupannCompositeAttribute
     global $config;
     $types      = [];
     $typeLabels = [];
-    foreach ($config->get_cfg_value('SupannCMSTypes', []) as $supannCMSType) {
-      list($type, $label) = explode(';', $supannCMSType);
+
+    // CMS Types
+    $supannCMSTypes = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSType',
+      'supannObjectCMSType'
+    );
+
+    // CMS Sources
+    $supannCMSSources = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSSource',
+      'supannObjectCMSSource'
+    );
+
+    foreach ($supannCMSTypes as $type => $label) {
       $types[]      = $type;
       $typeLabels[] = $label;
     }
@@ -41,12 +55,12 @@ class SupannCMSAppAffectationAttribute extends SupannCompositeAttribute
       new SelectAttribute(
         _('Source'), _('Card management system and establishment'),
         'supannCMSSource_source_'.$ldapName, TRUE,
-        $config->get_cfg_value('supannCMSSources', [])
+        $supannCMSSources
       ),
       new SelectAttribute(
         _('Domain'), _('Application domain'),
         'none_domaine_'.$ldapName, TRUE,
-        array_column($this->getConfigAppDomains(), 1)
+        array_keys($this->getConfigAppDomains())
       ),
       new StringAttribute(
         _('Id'), _('Application id'),
@@ -74,13 +88,20 @@ class SupannCMSAppAffectationAttribute extends SupannCompositeAttribute
 
   protected function getConfigAppDomains (): array
   {
-    global $config;
-    return array_map(
-      function ($supannCMSAppDomain) {
-        return explode(';', $supannCMSAppDomain, 2);
-      },
-      $config->get_cfg_value('supannCMSAppDomains', [])
+    // CMS AppDomain
+    $result = supann::getSupannObjects(
+      'fdSupannCMSRDN',
+      'fdSupannObjectCMSAppDomain',
+      'supannObjectCMSAppDomain'
     );
+
+    // Get only the option and domain from the key
+    $appDomains = [];
+    foreach (array_keys($result) as $optionDomain) {
+      list($option, $domain) = explode(':', $optionDomain);
+      $appDomains[$domain] = $option;
+    }
+    return $appDomains;
   }
 
   function supannGetValues (&$values)
@@ -105,7 +126,7 @@ class SupannCMSAppAffectationAttribute extends SupannCompositeAttribute
     }
     unset($attribute);
     if ($this->isValid() && !$this->isTemplate()) {
-      $domains  = array_column($this->getConfigAppDomains(), 0, 1);
+      $domains  = $this->getConfigAppDomains();
       $domain   = $this->attributes[2]->getValue();
       $id       = $this->attributes[3]->getValue();
       $supannCMSAppIdDomaine  = $id.'@'.$domain;

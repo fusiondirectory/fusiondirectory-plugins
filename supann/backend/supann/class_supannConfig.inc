@@ -179,6 +179,11 @@ class supannConfig extends simplePlugin
               'fdSupannPriveAdressePostaleRDN', TRUE,
               'ou=adressePostale,ou=prive,ou=supannobjects'
           ),
+          new StringAttribute(
+              _('SupAnn Carte Multi Services RDN'), _('Branch in which SupAnn Carte Multi Services Objects will be stored'),
+              'fdSupannCMSRDN', TRUE,
+              'ou=cms,ou=supannobjects'
+          ),
          ],
        ],
       'main' => [

@@ -93,6 +93,10 @@ class SupannEtuInscriptionAttribute extends SupannCompositeAttribute
     // Get only SISE (I don't know why but we only took SISE choices)
     if (!(empty($supannEtuSecteurDisciplinaire))) {
       list ($codes, $labels) = $supannEtuSecteurDisciplinaire['SISE'];
+      // Set $codes to empty array if not set
+      if (! isset($codes)) {
+        $codes = [];
+      }
       $key = array_search('{SISE}-', $codes);
       if ($key !== FALSE) {
         /* Move "empty" value as first one */
