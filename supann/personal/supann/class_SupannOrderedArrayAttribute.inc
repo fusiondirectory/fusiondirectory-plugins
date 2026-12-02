@@ -3,7 +3,7 @@
   This code is part of FusionDirectory (http://www.fusiondirectory.org)
 
   Copyright (C) 2010-2012 Antoine Gallavardin
-  Copyright (C) 2013-2020 FusionDirectory
+  Copyright (C) 2013-2026 FusionDirectory
 
   This program is free software; you can redistribute it and/or modify
   it under the terms of the GNU General Public License as published by
@@ -46,6 +46,15 @@ class SupannOrderedArrayAttribute extends OrderedArrayAttribute
           $newValues = array_unique(array_merge($this->plugin->attributesAccess[$ldapName]->getValue(), array_values($array)));
         } else {
           $newValues = array_values($array);
+        }
+
+        // Workaround if supannEtuInscription == 0 then we empty it
+        // array variable is [0] => "0" when we remove all supannEtuInscription
+        // array_values return 0
+        if (isset($newValues[0])) {
+          if ($newValues[0] == 0) {
+            $newValues = [];
+          }
         }
 
         $this->plugin->attributesAccess[$ldapName]->setValue($newValues);
