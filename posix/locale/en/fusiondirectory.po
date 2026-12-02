@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -228,9 +228,9 @@ msgstr ""
 
 #: personal/posix/class_posixAccount.inc:788
 #: personal/posix/class_posixAccount.inc:809
-#: personal/posix/class_posixAccount.inc:1011
-#: personal/posix/class_posixAccount.inc:1028
-#: personal/posix/class_posixAccount.inc:1040
+#: personal/posix/class_posixAccount.inc:1003
+#: personal/posix/class_posixAccount.inc:1020
+#: personal/posix/class_posixAccount.inc:1032
 msgid "Warning"
 msgstr ""
 
@@ -256,7 +256,6 @@ msgid "%sPoolMin >= %sPoolMax!"
 msgstr ""
 
 #: personal/posix/class_posixAccount.inc:884
-#: personal/posix/class_posixAccount.inc:920
 msgid "Cannot allocate a free ID:"
 msgstr ""
 
@@ -268,16 +267,12 @@ msgstr ""
 msgid "no ID available!"
 msgstr ""
 
-#: personal/posix/class_posixAccount.inc:920
-msgid "maximum tries exceeded!"
-msgstr ""
-
-#: personal/posix/class_posixAccount.inc:983
+#: personal/posix/class_posixAccount.inc:975
 msgid "Cannot allocate a free ID!"
 msgstr ""
 
-#: personal/posix/class_posixAccount.inc:1013
-#: personal/posix/class_posixAccount.inc:1030
+#: personal/posix/class_posixAccount.inc:1005
+#: personal/posix/class_posixAccount.inc:1022
 #, php-format
 msgid ""
 "%s\n"
@@ -285,11 +280,11 @@ msgid ""
 "Using default base!"
 msgstr ""
 
-#: personal/posix/class_posixAccount.inc:1031
+#: personal/posix/class_posixAccount.inc:1023
 msgid "\"nextIdHook\" did not return a valid output!"
 msgstr ""
 
-#: personal/posix/class_posixAccount.inc:1040
+#: personal/posix/class_posixAccount.inc:1032
 msgid "\"nextIdHook\" is not available. Using default base!"
 msgstr ""
 
@@ -355,7 +350,7 @@ msgid "Only allow this group to connect to this list of hosts"
 msgstr ""
 
 #: backend/posix/class_posixConfig.inc:27
-#: backend/posix/class_posixConfig.inc:41
+#: backend/posix/class_posixConfig.inc:47
 msgid "POSIX"
 msgstr ""
 
@@ -367,114 +362,114 @@ msgstr ""
 msgid "FusionDirectory POSIX plugin configuration"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:45
+#: backend/posix/class_posixConfig.inc:51
 msgid "POSIX groups RDN"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:45
+#: backend/posix/class_posixConfig.inc:51
 msgid "The branch where POSIX groups are stored."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:50
+#: backend/posix/class_posixConfig.inc:56
 msgid "Group/user min id"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:51
+#: backend/posix/class_posixConfig.inc:57
 msgid ""
 "The minimum assignable user or group id to avoid security leaks with id 0 "
 "accounts."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:56
+#: backend/posix/class_posixConfig.inc:62
 msgid "Next id hook"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:56
+#: backend/posix/class_posixConfig.inc:62
 msgid ""
 "A script to be called for finding the next free id number for users or "
 "groups."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:60
+#: backend/posix/class_posixConfig.inc:66
 msgid "Base number for user id"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:61
+#: backend/posix/class_posixConfig.inc:67
 msgid "Where to start looking for a new free user id."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:66
+#: backend/posix/class_posixConfig.inc:72
 msgid "Base number for group id"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:67
+#: backend/posix/class_posixConfig.inc:73
 msgid "Where to start looking for a new free group id."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:72
+#: backend/posix/class_posixConfig.inc:78
 msgid "Id allocation method"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:72
+#: backend/posix/class_posixConfig.inc:78
 msgid "Method to allocate user/group ids"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:75
+#: backend/posix/class_posixConfig.inc:81
 msgid "Traditional"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:75
+#: backend/posix/class_posixConfig.inc:81
 msgid "Samba unix id pool"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:78
+#: backend/posix/class_posixConfig.inc:84
 msgid "Pool user id min"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:78
+#: backend/posix/class_posixConfig.inc:84
 msgid "Minimum value for user id when using pool method"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:83
+#: backend/posix/class_posixConfig.inc:89
 msgid "Pool user id max"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:83
+#: backend/posix/class_posixConfig.inc:89
 msgid "Maximum value for user id when using pool method"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:88
+#: backend/posix/class_posixConfig.inc:94
 msgid "Pool group id min"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:88
+#: backend/posix/class_posixConfig.inc:94
 msgid "Minimum value for group id when using pool method"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:93
+#: backend/posix/class_posixConfig.inc:99
 msgid "Pool group id max"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:93
+#: backend/posix/class_posixConfig.inc:99
 msgid "Maximum value for group id when using pool method"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:100
+#: backend/posix/class_posixConfig.inc:106
 msgid "Shells"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:104
+#: backend/posix/class_posixConfig.inc:110
 msgid "Available shells"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:104
+#: backend/posix/class_posixConfig.inc:110
 msgid "Available POSIX shells for FD users."
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:111
+#: backend/posix/class_posixConfig.inc:116
 msgid "Default shell"
 msgstr ""
 
-#: backend/posix/class_posixConfig.inc:111
+#: backend/posix/class_posixConfig.inc:116
 msgid "Shell used by default when activating Unix tab."
 msgstr ""

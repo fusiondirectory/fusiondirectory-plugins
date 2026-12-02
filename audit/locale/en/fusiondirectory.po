@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -73,34 +73,44 @@ msgid "Security"
 msgstr ""
 
 #: personal/audit/class_auditSecurity.inc:28
-#: personal/audit/class_auditSecurity.inc:42
+#: personal/audit/class_auditSecurity.inc:41
 msgid "Security audit"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:46
+#: personal/audit/class_auditSecurity.inc:45
 msgid "Important events involving your account"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:59
+#: personal/audit/class_auditSecurity.inc:49
+#: personal/audit/class_auditSecurity.inc:53
+#: personal/audit/class_auditSecurity.inc:64
+msgid "Starting from"
+msgstr ""
+
+#: personal/audit/class_auditSecurity.inc:58
+msgid "Apply filter"
+msgstr ""
+
+#: personal/audit/class_auditSecurity.inc:76
 #: reports/audit/class_auditEvent.inc:50
 msgid "Event"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:60
+#: personal/audit/class_auditSecurity.inc:77
 #: reports/audit/class_auditEvent.inc:58
 msgid "Author"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:61
+#: personal/audit/class_auditSecurity.inc:78
 msgid "Origin"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:62
+#: personal/audit/class_auditSecurity.inc:79
 #: reports/audit/class_auditEvent.inc:54
 msgid "Time"
 msgstr ""
 
-#: personal/audit/class_auditSecurity.inc:63
+#: personal/audit/class_auditSecurity.inc:80
 #: reports/audit/class_auditEvent.inc:63
 msgid "Result"
 msgstr ""
@@ -191,35 +201,35 @@ msgstr ""
 msgid "Tasks Audit Object"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:54
+#: workflow/tasks/class_auditTask.inc:55
 msgid "Schedule Audit Retention"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:57
+#: workflow/tasks/class_auditTask.inc:58
 msgid "Retaining days"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:57
+#: workflow/tasks/class_auditTask.inc:58
 msgid "Numbers of days audit logs should be kept before deletion"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:63
+#: workflow/tasks/class_auditTask.inc:64
 msgid "Syslog Transformation"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:66
+#: workflow/tasks/class_auditTask.inc:67
 msgid "Enable Syslog Transformation"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:66
+#: workflow/tasks/class_auditTask.inc:67
 msgid "Enable transformation of audit logs into syslog format"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:70
+#: workflow/tasks/class_auditTask.inc:71
 msgid "Syslog Name Prefix"
 msgstr ""
 
-#: workflow/tasks/class_auditTask.inc:70
+#: workflow/tasks/class_auditTask.inc:71
 msgid "Prefix to use for syslog files name"
 msgstr ""
 
