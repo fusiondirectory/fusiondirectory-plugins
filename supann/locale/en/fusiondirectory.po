@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -17,76 +17,88 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: personal/supann/class_supannAccountEmployee.inc:32
+#: personal/supann/class_supannAccountEmployee.inc:37
+#: management/supannEmploye/class_supannEmployeManagement.inc:37
+#: backend/supann/class_supannConfig.inc:95
 msgid "SupAnn Employee"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:33
+#: personal/supann/class_supannAccountEmployee.inc:38
 msgid "SupAnn Employee Account Management"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:51
+#: personal/supann/class_supannAccountEmployee.inc:56
 msgid "Personal profile"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:54
+#: personal/supann/class_supannAccountEmployee.inc:59
 msgid "Personal ID"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:54
+#: personal/supann/class_supannAccountEmployee.inc:59
 msgid "supannEmpId - Employee identifier"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:58
+#: personal/supann/class_supannAccountEmployee.inc:63
+#: personal/supann/class_supannAccountExternal.inc:58
+msgid "End contract"
+msgstr ""
+
+#: personal/supann/class_supannAccountEmployee.inc:63
+#: personal/supann/class_supannAccountExternal.inc:58
+msgid "date of the end of the contract"
+msgstr ""
+
+#: personal/supann/class_supannAccountEmployee.inc:68
 msgid "Personal corps"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:58
+#: personal/supann/class_supannAccountEmployee.inc:68
 msgid "supannEmpCorps"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:63
+#: personal/supann/class_supannAccountEmployee.inc:73
 msgid "Activity"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:63
+#: personal/supann/class_supannAccountEmployee.inc:73
 msgid "supannActivite - Category of profession"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:70
+#: personal/supann/class_supannAccountEmployee.inc:80
 msgid "Roles"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:77
+#: personal/supann/class_supannAccountEmployee.inc:87
 msgid "supannRoleEntite"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:81
+#: personal/supann/class_supannAccountEmployee.inc:91
 msgid "Generic role"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:81
+#: personal/supann/class_supannAccountEmployee.inc:91
 msgid "supannRoleGenerique - Generic role of the person in the facility"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:85
+#: personal/supann/class_supannAccountEmployee.inc:95
 #: management/supannStructures/class_entite.inc:81
 msgid "Entity type"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:85
+#: personal/supann/class_supannAccountEmployee.inc:95
 msgid "supannTypeEntiteAffectation - type of the assigned entity"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:89
-#: personal/supann/class_supannAccountStudent.inc:154
+#: personal/supann/class_supannAccountEmployee.inc:99
+#: personal/supann/class_supannAccountStudent.inc:167
 #: management/supannStructures/class_entite.inc:27
 #: management/supannStructures/class_entite.inc:48
 msgid "Entity"
 msgstr ""
 
-#: personal/supann/class_supannAccountEmployee.inc:89
-#: personal/supann/class_supannAccount.inc:93
+#: personal/supann/class_supannAccountEmployee.inc:99
+#: personal/supann/class_supannAccount.inc:128
 msgid ""
 "supannEntiteAffectation - Represents assignments of the person in an "
 "institution, a component, service, etc."
@@ -95,8 +107,8 @@ msgstr ""
 #: personal/supann/class_supannAccount.inc:32
 #: management/groups/supann/class_supannGroup.inc:33
 #: management/applications/supann/class_supannApplications.inc:28
-#: backend/supann/class_supannConfig.inc:27
-#: backend/supann/class_supannConfig.inc:78
+#: backend/supann/class_supannConfig.inc:30
+#: backend/supann/class_supannConfig.inc:190
 msgid "SupAnn"
 msgstr ""
 
@@ -104,255 +116,202 @@ msgstr ""
 msgid "SupAnn information management plugin"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:51
+#: personal/supann/class_supannAccount.inc:54
+#: personal/supann/class_supannAccount.inc:72
+#: management/supannPopulation/class_supannCodePopulation.inc:26
+msgid "Population Code"
+msgstr ""
+
+#: personal/supann/class_supannAccount.inc:58
+#: personal/supann/class_supannAccount.inc:76
+msgid "Main Population Code"
+msgstr ""
+
+#: personal/supann/class_supannAccount.inc:86
 msgid "Identity"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:54
+#: personal/supann/class_supannAccount.inc:89
 msgid "Civilite"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:54
+#: personal/supann/class_supannAccount.inc:89
 msgid "supannCivilite - Civility for this person"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:59
+#: personal/supann/class_supannAccount.inc:94
 msgid "Alias login"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:59
+#: personal/supann/class_supannAccount.inc:94
 msgid "supannAliasLogin - An alias for the login of this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:64
+#: personal/supann/class_supannAccount.inc:99
 #: management/groups/supann/class_supannGroup.inc:63
 #: management/applications/supann/class_supannApplications.inc:54
 msgid "Ref ids"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:64
+#: personal/supann/class_supannAccount.inc:99
 #: management/groups/supann/class_supannGroup.inc:63
 #: management/applications/supann/class_supannApplications.inc:54
 msgid "supannRefId - IDs/links for this user on other systems"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:72
+#: personal/supann/class_supannAccount.inc:107
 msgid "Parrain"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:72
+#: personal/supann/class_supannAccount.inc:107
 msgid "supannParrainDN - Person or structure responsible for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:79
+#: personal/supann/class_supannAccount.inc:114
 msgid "Affiliation and Assignment"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:83
-#: personal/supann/class_supannAccountStudent.inc:148
+#: personal/supann/class_supannAccount.inc:118
+#: personal/supann/class_supannAccountStudent.inc:161
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:32
 #: management/supannStructures/class_etablissement.inc:33
 msgid "Establishment"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:83
+#: personal/supann/class_supannAccount.inc:118
 msgid ""
 "supannEtablissement - Institution or unit of administrative attachment of "
 "the person"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:88
+#: personal/supann/class_supannAccount.inc:123
 msgid "Primary assignment"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:88
+#: personal/supann/class_supannAccount.inc:123
 msgid "supannEntiteAffectationPrincipale - Main assignment of the person"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:93
+#: personal/supann/class_supannAccount.inc:128
 msgid "Assignments"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:99
+#: personal/supann/class_supannAccount.inc:134
 msgid "Entity types"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:99
+#: personal/supann/class_supannAccount.inc:134
 msgid ""
 "supannTypeEntiteAffectation - Types of the entities this person is assigned "
 "to"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:106
+#: personal/supann/class_supannAccount.inc:141
 #: management/applications/supann/class_supannApplications.inc:44
 msgid "Contact"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:110
+#: personal/supann/class_supannAccount.inc:145
 msgid "Other phone numbers"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:110
+#: personal/supann/class_supannAccount.inc:145
 msgid "supannAutreTelephone - Other phone numbers for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:116
+#: personal/supann/class_supannAccount.inc:151
 msgid "supannTelephonePrive - Private phone numbers for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:120
+#: personal/supann/class_supannAccount.inc:155
 msgid "Phone number type"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:124
+#: personal/supann/class_supannAccount.inc:159
 msgid "Phone number"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:131
+#: personal/supann/class_supannAccount.inc:166
 msgid "Private phone numbers"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:136
+#: personal/supann/class_supannAccount.inc:171
 msgid "Other email addresses"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:136
+#: personal/supann/class_supannAccount.inc:171
 msgid ""
 "supannAutreMail - Other email addresses for this user. Each must be unique"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:142
+#: personal/supann/class_supannAccount.inc:177
 msgid "Personal email addresses"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:142
+#: personal/supann/class_supannAccount.inc:177
 msgid "supannMailPerso - Personal email addresses for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:148
+#: personal/supann/class_supannAccount.inc:183
 msgid "supannMailPrive - Private email addresses for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:152
+#: personal/supann/class_supannAccount.inc:187
 msgid "Email address type"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:156
+#: personal/supann/class_supannAccount.inc:191
 msgid "Email address"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:163
+#: personal/supann/class_supannAccount.inc:198
 msgid "Private email addresses"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:168
+#: personal/supann/class_supannAccount.inc:203
 msgid "supannAdressePostalePrivee - Private addresses for this user"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:172
+#: personal/supann/class_supannAccount.inc:207
 msgid "Address type"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:176
+#: personal/supann/class_supannAccount.inc:211
 #: management/supannStructures/class_etablissement.inc:87
 msgid "Address"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:183
+#: personal/supann/class_supannAccount.inc:218
 msgid "Private addresses"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:187
+#: personal/supann/class_supannAccount.inc:222
 msgid "Red list"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:187
+#: personal/supann/class_supannAccount.inc:222
 msgid "supannListeRouge - Should this person be on the red list"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:191
+#: personal/supann/class_supannAccount.inc:226
 msgid "Forward messages to"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:191
+#: personal/supann/class_supannAccount.inc:226
 msgid "Addresses to which messages should be forwarded"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:197
-#: management/supannObjects/class_supannCodePopulation.inc:26
-msgid "Population Code"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:201
-#: backend/supann/class_supannConfig.inc:287
-msgid "Main Population Code"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:208
-#: personal/supann/class_supannAccount.inc:222
-#: backend/supann/class_supannConfig.inc:301
+#: personal/supann/class_supannAccount.inc:233
+#: personal/supann/class_supannAccount.inc:247
 msgid "Consent"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:213
+#: personal/supann/class_supannAccount.inc:238
 msgid "supannConsentement - user consent on the usage of his information"
 msgstr ""
 
-#: personal/supann/class_supannAccount.inc:297
-#: personal/supann/class_supannAccount.inc:333
-msgid "Personal"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:298
-#: personal/supann/class_supannAccount.inc:334
-msgid "Legal representative"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:299
-#: personal/supann/class_supannAccount.inc:335
-msgid "Professional"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:300
-msgid "Emergency"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:301
-#: personal/supann/class_supannAccount.inc:336
-msgid "Temporary"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:314
-msgid "Personal mobile"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:315
-msgid "Personal landline"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:316
-msgid "Legal guardian mobile"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:317
-msgid "Legal guardian landline"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:318
-msgid "Professional mobile"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:319
-msgid "Professional landline"
-msgstr ""
-
-#: personal/supann/class_supannAccount.inc:320
-msgid "Emergency phone"
-msgstr ""
-
 #: personal/supann/class_supannCMS.inc:38
-#: backend/supann/class_supannConfig.inc:170
-#: backend/supann/class_supannConfig.inc:373
+#: backend/supann/class_supannConfig.inc:234
 msgid "Multiservice card"
 msgstr ""
 
@@ -380,128 +339,133 @@ msgstr ""
 
 #: personal/supann/class_supannCMS.inc:108
 #: personal/supann/class_supannCMS.inc:118
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:37
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:44
-#: backend/supann/class_supannConfig.inc:102
-#: backend/supann/class_supannConfig.inc:124
-#: backend/supann/class_supannConfig.inc:146
-#: backend/supann/class_supannConfig.inc:179
-#: backend/supann/class_supannConfig.inc:337
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:51
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:63
 msgid "Type"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:109
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:49
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:68
 msgid "Format"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:110
 #: personal/supann/class_supannCMS.inc:121
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:52
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:54
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:66
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:73
 msgid "Id"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:111
 #: personal/supann/class_supannCMS.inc:122
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:56
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:58
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:70
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:77
 msgid "Valid"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:112
 #: personal/supann/class_supannCMS.inc:119
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:42
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:64
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:56
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:83
+#: management/supannCMS/class_supannObjectCMSSource.inc:52
 msgid "Source"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:113
 #: personal/supann/class_supannCMS.inc:123
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:62
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:76
 #: personal/supann/class_supannAccountStatus.inc:87
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:69
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:88
 #: management/groups/supann/class_supannGroup.inc:49
 #: management/applications/supann/class_supannApplicationAccountStatus.inc:87
 msgid "End date"
 msgstr ""
 
 #: personal/supann/class_supannCMS.inc:120
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:47
-#: backend/supann/class_supannConfig.inc:257
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:61
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:62
 msgid "Domain"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:32
+#: personal/supann/class_supannAccountStudent.inc:37
+#: management/supannStudent/class_supannStudentManagement.inc:37
 msgid "SupAnn Student"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:33
+#: personal/supann/class_supannAccountStudent.inc:38
 msgid "SupAnn Student Account management"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:51
+#: personal/supann/class_supannAccountStudent.inc:56
 msgid "Student profile"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:54
+#: personal/supann/class_supannAccountStudent.inc:59
 msgid "INE code"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:54
+#: personal/supann/class_supannAccountStudent.inc:59
 msgid "supannCodeINE - INE code of this student"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:58
+#: personal/supann/class_supannAccountStudent.inc:63
 msgid "Student ID"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:58
+#: personal/supann/class_supannAccountStudent.inc:63
 msgid "supannEtuId - Scolarity id"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:64
+#: personal/supann/class_supannAccountStudent.inc:67
+msgid "End scolarity"
+msgstr ""
+
+#: personal/supann/class_supannAccountStudent.inc:67
+msgid "date of the end of the scolarity"
+msgstr ""
+
+#: personal/supann/class_supannAccountStudent.inc:74
 msgid "Student registrations"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:79
+#: personal/supann/class_supannAccountStudent.inc:89
 msgid "supannEtuInscription - Registrations for this student"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:149
+#: personal/supann/class_supannAccountStudent.inc:162
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:36
 msgid "Year"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:150
+#: personal/supann/class_supannAccountStudent.inc:163
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:41
 msgid "Registration type"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:151
+#: personal/supann/class_supannAccountStudent.inc:164
 msgid "Sector"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:152
+#: personal/supann/class_supannAccountStudent.inc:165
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:49
 msgid "Diploma type"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:153
+#: personal/supann/class_supannAccountStudent.inc:166
 msgid "Curriculum"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:155
+#: personal/supann/class_supannAccountStudent.inc:168
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:61
 msgid "Diploma"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:156
+#: personal/supann/class_supannAccountStudent.inc:169
 #: personal/supann/class_SupannEtuInscriptionAttribute.inc:65
 msgid "Step"
 msgstr ""
 
-#: personal/supann/class_supannAccountStudent.inc:157
+#: personal/supann/class_supannAccountStudent.inc:170
 msgid "Element"
 msgstr ""
 
@@ -573,7 +537,7 @@ msgid "9th year"
 msgstr ""
 
 #: personal/supann/class_supannFC.inc:33
-#: backend/supann/class_supannConfig.inc:378
+#: backend/supann/class_supannConfig.inc:239
 msgid "France Connect"
 msgstr ""
 
@@ -649,34 +613,46 @@ msgstr ""
 msgid "Subject from OpenID Connect standard in the France Connect system"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:37
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:44
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:51
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:63
 msgid "supannCMSType - Card type"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:42
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:56
 msgid "Card management system and establishment"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:47
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:61
 msgid "Application domain"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:52
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:66
 msgid "Application id"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:56
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:70
 msgid "Application validity"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:62
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:69
+#: personal/supann/class_SupannCMSAppAffectationAttribute.inc:76
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:88
 msgid "End of validity date, if any"
 msgstr ""
 
+#: personal/supann/class_supannAccountExternal.inc:37
+msgid "SupAnn External"
+msgstr ""
+
+#: personal/supann/class_supannAccountExternal.inc:38
+msgid "SupAnn External Account Management"
+msgstr ""
+
+#: personal/supann/class_supannAccountExternal.inc:55
+msgid "External profile"
+msgstr ""
+
 #: personal/supann/class_supannAccountStatus.inc:35
-#: backend/supann/class_supannConfig.inc:368
+#: backend/supann/class_supannConfig.inc:229
 msgid "SupAnn status"
 msgstr ""
 
@@ -753,19 +729,19 @@ msgstr ""
 msgid "Resource \"%s\" is present more than once in supannRessourceEtatDate"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:49
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:68
 msgid "Card format"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:54
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:73
 msgid "Card id"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:58
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:77
 msgid "Card validity"
 msgstr ""
 
-#: personal/supann/class_SupannCMSAffectationAttribute.inc:64
+#: personal/supann/class_SupannCMSAffectationAttribute.inc:83
 msgid "Card managing system and establishment"
 msgstr ""
 
@@ -835,6 +811,276 @@ msgstr ""
 msgid "None"
 msgstr ""
 
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:26
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:27
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:32
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:33
+msgid "SupAnn EtuRegimeInscription"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:48
+msgid "Supann EtuRegimeInscription"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:52
+msgid "EtuRegimeInscription Name"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:52
+msgid "The name of this Supann EtuRegimeInscription"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:56
+msgid "EtuRegimeInscription Label"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:56
+msgid "The label of this Supann EtuRegimeInscription"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:60
+msgid "EtuRegimeInscription Description"
+msgstr ""
+
+#: management/supannStudent/class_supannEtuRegimeInscription.inc:60
+msgid "The description explaining this Supann EtuRegimeInscription"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:26
+#: management/supannStudent/class_supannDiscipline.inc:27
+#: management/supannStudent/class_supannDiscipline.inc:32
+#: management/supannStudent/class_supannDiscipline.inc:33
+msgid "SupAnn Discipline"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:48
+msgid "Supann Discipline"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:52
+msgid "Discipline Name"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:52
+msgid "The name of this Supann Discipline"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:56
+msgid "Discipline Label"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:56
+msgid "The label of this Supann Discipline"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:60
+msgid "Discipline Description"
+msgstr ""
+
+#: management/supannStudent/class_supannDiscipline.inc:60
+msgid "The description explaining this Supann Discipline"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:26
+#: management/supannStudent/class_supannTypeDiplome.inc:27
+#: management/supannStudent/class_supannTypeDiplome.inc:32
+#: management/supannStudent/class_supannTypeDiplome.inc:33
+msgid "SupAnn TypeDiplome"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:48
+msgid "Supann TypeDiplome"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:52
+msgid "TypeDiplome Name"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:52
+msgid "The name of this Supann TypeDiplome"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:56
+msgid "TypeDiplome Label"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:56
+msgid "The label of this Supann TypeDiplome"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:60
+msgid "TypeDiplome Description"
+msgstr ""
+
+#: management/supannStudent/class_supannTypeDiplome.inc:60
+msgid "The description explaining this Supann TypeDiplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:26
+#: management/supannStudent/class_supannDiplome.inc:27
+#: management/supannStudent/class_supannDiplome.inc:32
+#: management/supannStudent/class_supannDiplome.inc:33
+msgid "SupAnn Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:48
+msgid "Supann Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:52
+msgid "Diplome Name"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:52
+msgid "The name of this Supann Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:56
+msgid "The label of this Supann Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:60
+#: management/supannStudent/class_supannDiplome.inc:61
+msgid "Diplome Label 1"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:66
+#: management/supannStudent/class_supannDiplome.inc:67
+msgid "Diplome Label 2"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:76
+msgid "Diplome Description"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:76
+msgid "The description explaining this Supann Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:82
+#: management/supannStudent/class_supannDiplome.inc:85
+msgid "Type Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:86
+msgid "Select one Type Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:99
+msgid "Secteur Discipinaire"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:102
+msgid "Discipline Sector"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:103
+msgid "Select one Discipline Sector"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:124
+msgid "You must select only 1 Type Diplome"
+msgstr ""
+
+#: management/supannStudent/class_supannDiplome.inc:131
+msgid "You must select only 1 Discipline Sector"
+msgstr ""
+
+#: management/supannStudent/class_supannStudentManagement.inc:38
+msgid "Manage SupAnn Student lists"
+msgstr ""
+
+#: management/supannStudent/class_supannStudentManagement.inc:40
+#: management/supannPopulation/class_supannPopulationManagement.inc:40
+#: management/supannPrive/class_supannPriveManagement.inc:40
+#: management/supannPrefix/class_supannPrefixManagement.inc:40
+#: management/supannEntityType/class_supannEntityTypeManagement.inc:40
+#: management/supannCMS/class_supannObjectCMSManagement.inc:40
+#: management/supannCivility/class_supannCiviliteManagement.inc:40
+#: management/supannConsent/class_supannConsentManagement.inc:40
+#: management/supannEmploye/class_supannEmployeManagement.inc:40
+#: management/supannRessources/class_supannRessourcesManagement.inc:40
+msgid "Supann Objects"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:27
+#: management/supannPopulation/class_supannCodePopulation.inc:32
+#: management/supannPopulation/class_supannCodePopulation.inc:33
+msgid "SupAnn Population Code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:48
+msgid "Supann Population Code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:52
+msgid "Population Code Name"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:52
+msgid "The name of this Supann Population Code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:56
+msgid "Population Code Label"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:56
+msgid "The label of this Supann Population Code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:60
+msgid "Population Code Description"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:60
+msgid "The description explaining this Supann Population Code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:64
+msgid "Weight"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:64
+msgid ""
+"Weight for primary affiliation determination when multiple codes are present "
+"(higher wins)"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:71
+msgid "eduPerson Affiliation Mapping"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:75
+msgid "Affiliations"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:75
+msgid "eduPersonAffiliation values mapped for this population code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:80
+msgid "Primary Affiliation"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:80
+msgid "eduPersonPrimaryAffiliation value mapped for this population code"
+msgstr ""
+
+#: management/supannPopulation/class_supannCodePopulation.inc:153
+msgid ""
+"\"member\" and \"affiliate\" values are incompatible for "
+"fdSupannPopulationEduPersonAffiliation. Please remove one of them."
+msgstr ""
+
+#: management/supannPopulation/class_supannPopulationManagement.inc:37
+msgid "SupAnn Population"
+msgstr ""
+
+#: management/supannPopulation/class_supannPopulationManagement.inc:38
+msgid "Manage SupAnn Population objects"
+msgstr ""
+
 #: management/groups/supann/class_supannGroup.inc:34
 msgid "SupAnn group"
 msgstr ""
@@ -862,6 +1108,115 @@ msgstr ""
 
 #: management/groups/supann/class_supannGroup.inc:58
 msgid "Users or groups allowed to edit this group"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:26
+#: management/supannPrive/class_supannMailPriveTypes.inc:27
+#: management/supannPrive/class_supannMailPriveTypes.inc:32
+#: management/supannPrive/class_supannMailPriveTypes.inc:33
+msgid "SupAnn Mail Prive types"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:48
+msgid "Supann Mail Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:52
+#: management/supannPrive/class_supannAdressePostalePrive.inc:52
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:52
+#: management/supannCMS/class_supannObjectCMSType.inc:52
+#: management/supannStructures/class_etablissement.inc:62
+#: management/supannStructures/class_entite.inc:51
+msgid "Name"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:52
+msgid "The name of this Supann Mail Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:56
+#: management/supannPrive/class_supannAdressePostalePrive.inc:56
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:56
+#: management/supannCMS/class_supannObjectCMSFormat.inc:74
+#: management/supannCMS/class_supannObjectCMSType.inc:56
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:73
+#: management/supannCMS/class_supannObjectCMSSource.inc:56
+msgid "Label"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:56
+msgid "The label of this Supann Mail Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:60
+#: management/supannPrive/class_supannAdressePostalePrive.inc:60
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:60
+#: management/supannCMS/class_supannObjectCMSFormat.inc:80
+#: management/supannCMS/class_supannObjectCMSType.inc:60
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:79
+#: management/supannCMS/class_supannObjectCMSSource.inc:60
+#: management/supannStructures/class_etablissement.inc:66
+#: management/supannStructures/class_entite.inc:55
+msgid "Description"
+msgstr ""
+
+#: management/supannPrive/class_supannMailPriveTypes.inc:60
+msgid "The description explaining this Supann Mail Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannAdressePostalePrive.inc:26
+#: management/supannPrive/class_supannAdressePostalePrive.inc:27
+#: management/supannPrive/class_supannAdressePostalePrive.inc:32
+#: management/supannPrive/class_supannAdressePostalePrive.inc:33
+msgid "SupAnn AdressePostale Prive types"
+msgstr ""
+
+#: management/supannPrive/class_supannAdressePostalePrive.inc:48
+msgid "Supann AdressePostale Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannAdressePostalePrive.inc:52
+msgid "The name of this Supann AdressePostale Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannAdressePostalePrive.inc:56
+msgid "The label of this Supann AdressePostale Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannAdressePostalePrive.inc:60
+msgid "The description explaining this Supann AdressePostale Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannPriveManagement.inc:37
+#: backend/supann/class_supannConfig.inc:160
+msgid "SupAnn Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannPriveManagement.inc:38
+msgid "Manage SupAnn Prive objects"
+msgstr ""
+
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:26
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:27
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:32
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:33
+msgid "SupAnn Telephone Prive types"
+msgstr ""
+
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:48
+msgid "Supann Telephone Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:52
+msgid "The name of this Supann Telephone Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:56
+msgid "The label of this Supann Telephone Prive"
+msgstr ""
+
+#: management/supannPrive/class_supannTelephonePriveTypes.inc:60
+msgid "The description explaining this Supann Telephone Prive"
 msgstr ""
 
 #: management/applications/supann/class_supannApplications.inc:29
@@ -909,215 +1264,632 @@ msgstr ""
 msgid "SupAnn Applications status management"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:27
-msgid "Sub State"
+#: management/supannPrefix/class_supannPrefixManagement.inc:37
+#: management/supannPrefix/class_supannPrefix.inc:26
+#: management/supannPrefix/class_supannPrefix.inc:27
+#: management/supannPrefix/class_supannPrefix.inc:32
+#: management/supannPrefix/class_supannPrefix.inc:33
+msgid "SupAnn Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:28
-#: management/supannObjects/class_supannRessourceSubState.inc:33
-#: management/supannObjects/class_supannRessourceSubState.inc:34
-msgid "SupAnn Sub State"
+#: management/supannPrefix/class_supannPrefixManagement.inc:38
+msgid "Manage SupAnn Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:51
-msgid "Supann Ressource Sub State"
+#: management/supannPrefix/class_supannPrefix.inc:61
+msgid "Supann Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:55
-msgid "Sub State Name"
+#: management/supannPrefix/class_supannPrefix.inc:64
+msgid "Prefix Name"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:55
-msgid "The name of the Supann Sub State"
+#: management/supannPrefix/class_supannPrefix.inc:64
+msgid "The name of this Supann Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:59
-msgid "Sub State Label"
+#: management/supannPrefix/class_supannPrefix.inc:68
+msgid "Prefix Label"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:59
-msgid "The label of the Supann Sub State"
+#: management/supannPrefix/class_supannPrefix.inc:68
+msgid "The label of this Supann Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:63
-msgid "Sub State Description"
+#: management/supannPrefix/class_supannPrefix.inc:72
+msgid "Prefix Description"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceSubState.inc:63
-msgid "The description explaining this Supann Sub State"
+#: management/supannPrefix/class_supannPrefix.inc:72
+msgid "The description explaining this Supann Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:27
-#: management/supannObjects/class_supannCodePopulation.inc:32
-msgid "SupAnn Population Code"
+#: management/supannPrefix/class_supannPrefix.inc:78
+#: management/supannPrefix/class_supannPrefix.inc:81
+msgid "Available Lists"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:33
-msgid "SupAnn Population Code "
+#: management/supannPrefix/class_supannPrefix.inc:82
+msgid "Select one or more available Lists for this Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:48
-msgid "Supann Population Code"
+#: management/supannPrefix/class_supannPrefix.inc:103
+#: management/supannPrefix/class_supannPrefix.inc:106
+msgid "Type Lists"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:52
-msgid "Population Code Name"
+#: management/supannPrefix/class_supannPrefix.inc:107
+msgid "Select one type for the Prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:52
-msgid "The name of this Supann Population Code"
+#: management/supannPrefix/class_supannPrefix.inc:133
+msgid "Only main tab can compute dn"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:56
-msgid "Population Code Label"
+#: management/supannPrefix/class_supannPrefix.inc:138
+#, php-format
+msgid "Could not compute dn: no parent tab class for \"%s\""
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:56
-msgid "The label of this Supann Population Code"
+#: management/supannPrefix/class_supannPrefix.inc:147
+#, php-format
+msgid ""
+"Could not compute dn: could not find objectType info from tab class \"%s\""
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:60
-msgid "Population Code Description"
+#: management/supannPrefix/class_supannPrefix.inc:191
+msgid "Select a Type for the Supann prefix"
 msgstr ""
 
-#: management/supannObjects/class_supannCodePopulation.inc:60
-msgid "The description explaining this Supann Population Code"
+#: management/supannEntityType/class_supannEntityType.inc:26
+#: management/supannEntityType/class_supannEntityType.inc:27
+#: management/supannStructures/class_entite.inc:31
+msgid "SupAnn Entity"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:27
-msgid "State"
+#: management/supannEntityType/class_supannEntityType.inc:32
+#: management/supannEntityType/class_supannEntityType.inc:33
+#: management/supannEntityType/class_supannEntityTypeManagement.inc:37
+msgid "SupAnn Entity Type"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:28
-#: management/supannObjects/class_supannRessourceState.inc:33
-#: management/supannObjects/class_supannRessourceState.inc:34
-msgid "SupAnn State"
+#: management/supannEntityType/class_supannEntityType.inc:48
+msgid "Supann Entity"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:58
-msgid "Supann Ressource State"
+#: management/supannEntityType/class_supannEntityType.inc:52
+msgid "Entity Type Name"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:62
-msgid "State Name"
+#: management/supannEntityType/class_supannEntityType.inc:52
+msgid "The name of this Supann Entity type"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:62
-msgid "The name of the Supann State"
+#: management/supannEntityType/class_supannEntityType.inc:56
+msgid "Entity Label"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:66
-msgid "State Label"
+#: management/supannEntityType/class_supannEntityType.inc:56
+msgid "The label of this Supann Entity type"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:66
-msgid "The label of the Supann State"
+#: management/supannEntityType/class_supannEntityType.inc:60
+msgid "Entite type description"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:70
-msgid "State Description"
+#: management/supannEntityType/class_supannEntityType.inc:60
+msgid "The description explaining this Supann Entite type"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:70
-msgid "The description explaining this Supann State"
+#: management/supannEntityType/class_supannEntityTypeManagement.inc:38
+msgid "Manage SupAnn Entity Type objects"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:76
-#: management/supannObjects/class_supannRessourceState.inc:80
-msgid "Available Sub States"
+#: management/supannCMS/class_supannObjectCMSManagement.inc:37
+msgid "SupAnn CMS"
 msgstr ""
 
-#: management/supannObjects/class_supannRessourceState.inc:81
-msgid "Select one or more available Sub States for this State"
+#: management/supannCMS/class_supannObjectCMSManagement.inc:38
+msgid "Manage SupAnn CMS objects"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:26
+#: management/supannCMS/class_supannObjectCMSFormat.inc:26
+#: management/supannCMS/class_supannObjectCMSFormat.inc:27
+#: management/supannCMS/class_supannObjectCMSFormat.inc:32
+#: management/supannCMS/class_supannObjectCMSFormat.inc:33
+msgid "SupAnn CMS Formats"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:48
+msgid "Supann CMS Format"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:52
+msgid "Allowed formats for multiservice cards"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:56
+msgid "Technology"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:56
+msgid "Technology name in uppercase"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:62
+msgid "Encoding"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:62
+msgid "Encoding name in uppercase"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:71
+msgid "Card formats"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:74
+msgid "The label of this Supann CMS Format"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSFormat.inc:80
+msgid "The description explaining this Supann CMS Format"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSType.inc:26
+#: management/supannCMS/class_supannObjectCMSType.inc:27
+#: management/supannCMS/class_supannObjectCMSType.inc:32
+#: management/supannCMS/class_supannObjectCMSType.inc:33
+msgid "SupAnn CMS types"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSType.inc:48
+msgid "Supann CMS Type"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSType.inc:52
+msgid "The name of this Supann CMS Type"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSType.inc:56
+msgid "The label of this Supann CMS Type"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSType.inc:60
+msgid "The description explaining this Supann CMS Type"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:26
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:27
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:32
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:33
+msgid "SupAnn CMS AppDomains"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:48
+msgid "Supann CMS AppDomain"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:52
+msgid "Domains for card applications"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:56
+msgid "Option"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:56
+msgid "Attribute option to use, starting with x-"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:62
+msgid "Domain to use"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:70
+msgid "Card application domains"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:73
+msgid "The label of this Supann CMS AppDomain"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSAppDomain.inc:79
+msgid "The description explaining this Supann CMS AppDomain"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSSource.inc:26
+#: management/supannCMS/class_supannObjectCMSSource.inc:27
+#: management/supannCMS/class_supannObjectCMSSource.inc:32
+#: management/supannCMS/class_supannObjectCMSSource.inc:33
+msgid "SupAnn CMS Sources"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSSource.inc:48
+msgid "Supann CMS Source"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSSource.inc:52
+msgid "Multi service card possible sources, with format system@domain"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSSource.inc:56
+msgid "The label of this Supann CMS Source"
+msgstr ""
+
+#: management/supannCMS/class_supannObjectCMSSource.inc:60
+msgid "The description explaining this Supann CMS Source"
+msgstr ""
+
+#: management/supannCivility/class_supannCiviliteManagement.inc:37
+msgid "SupAnn Civilite"
+msgstr ""
+
+#: management/supannCivility/class_supannCiviliteManagement.inc:38
+msgid "Manage SupAnn Civilite objects"
+msgstr ""
+
+#: management/supannCivility/class_supannCivilite.inc:26
 msgid "Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:27
-#: management/supannObjects/class_supannCivilite.inc:32
-#: management/supannObjects/class_supannCivilite.inc:33
-#: backend/supann/class_supannConfig.inc:70
+#: management/supannCivility/class_supannCivilite.inc:27
+#: management/supannCivility/class_supannCivilite.inc:32
+#: management/supannCivility/class_supannCivilite.inc:33
+#: backend/supann/class_supannConfig.inc:68
 msgid "SupAnn Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:48
+#: management/supannCivility/class_supannCivilite.inc:48
 msgid "Supann Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:52
+#: management/supannCivility/class_supannCivilite.inc:52
 msgid "Civility Name"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:52
+#: management/supannCivility/class_supannCivilite.inc:52
 msgid "The name of the Supann Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:56
+#: management/supannCivility/class_supannCivilite.inc:56
 msgid "Civility Label"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:56
+#: management/supannCivility/class_supannCivilite.inc:56
 msgid "The label of the Supann Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:60
+#: management/supannCivility/class_supannCivilite.inc:60
 msgid "Civility Description"
 msgstr ""
 
-#: management/supannObjects/class_supannCivilite.inc:60
+#: management/supannCivility/class_supannCivilite.inc:60
 msgid "The description explaining this Supann Civility"
 msgstr ""
 
-#: management/supannObjects/class_supannObjectsManagement.inc:37
-msgid "SupAnn Objects"
+#: management/supannConsent/class_supannConsentType.inc:26
+msgid "Consent Type"
 msgstr ""
 
-#: management/supannObjects/class_supannObjectsManagement.inc:38
-msgid "Manage SupAnn objects"
+#: management/supannConsent/class_supannConsentType.inc:27
+#: management/supannConsent/class_supannConsentType.inc:32
+#: management/supannConsent/class_supannConsentType.inc:33
+msgid "SupAnn Consent Type"
 msgstr ""
 
-#: management/supannObjects/class_supannObjectsManagement.inc:40
-#: management/supannStructures/class_supannStructuresManagement.inc:41
-msgid "Supann"
+#: management/supannConsent/class_supannConsentType.inc:48
+msgid "Supann Consent Type"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:26
+#: management/supannConsent/class_supannConsentType.inc:52
+msgid "Consent Type Name"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentType.inc:52
+msgid "The name of the Supann Consent Type"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentType.inc:56
+msgid "Consent Type Label"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentType.inc:56
+msgid "The label of the Supann Consent Type"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentType.inc:60
+msgid "Consent Type Description"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentType.inc:60
+msgid "The description explaining this Supann Consent Type"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentManagement.inc:37
+msgid "SupAnn Consent"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentManagement.inc:38
+msgid "Manage SupAnn Consent objects"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:26
+msgid "Consent Object"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:27
+#: management/supannConsent/class_supannConsentObject.inc:32
+#: management/supannConsent/class_supannConsentObject.inc:33
+msgid "SupAnn Consent Object"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:48
+msgid "Supann Consent Object"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:52
+msgid "Consent Object Name"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:52
+msgid "The name of the Supann Consent Object"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:56
+msgid "Consent Object Label"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:56
+msgid "The label of the Supann Consent Object"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:60
+msgid "Consent Object Description"
+msgstr ""
+
+#: management/supannConsent/class_supannConsentObject.inc:60
+msgid "The description explaining this Supann Consent Object"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:26
+#: management/supannEmploye/class_supannActivite.inc:27
+#: management/supannEmploye/class_supannActivite.inc:32
+#: management/supannEmploye/class_supannActivite.inc:33
+msgid "SupAnn Activite"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:48
+msgid "Supann Activite"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:52
+msgid "Activite Name"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:52
+msgid "The name of this Supann Activite"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:56
+msgid "Activite Label"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:56
+msgid "The label of this Supann Activite"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:60
+msgid "Activite Description"
+msgstr ""
+
+#: management/supannEmploye/class_supannActivite.inc:60
+msgid "The description explaining this Supann Activite"
+msgstr ""
+
+#: management/supannEmploye/class_supannEmployeManagement.inc:38
+msgid "Manage Supann Employee objects"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:26
+#: management/supannEmploye/class_supannCorps.inc:27
+#: management/supannEmploye/class_supannCorps.inc:32
+#: management/supannEmploye/class_supannCorps.inc:33
+msgid "SupAnn Corps"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:48
+msgid "Supann Corps"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:52
+msgid "Corps Name"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:52
+msgid "The name of this Supann Corps"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:56
+msgid "Corps Label"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:56
+msgid "The label of this Supann Corps"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:60
+msgid "Corps Description"
+msgstr ""
+
+#: management/supannEmploye/class_supannCorps.inc:60
+msgid "The description explaining this Supann Corps"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:26
+#: management/supannEmploye/class_supannRole.inc:27
+#: management/supannEmploye/class_supannRole.inc:32
+#: management/supannEmploye/class_supannRole.inc:33
+msgid "SupAnn Role"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:48
+msgid "Supann Role"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:52
+msgid "Role Name"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:52
+msgid "The name of this Supann Role"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:56
+msgid "Role Label"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:56
+msgid "The label of this Supann Role"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:60
+msgid "Role Description"
+msgstr ""
+
+#: management/supannEmploye/class_supannRole.inc:60
+msgid "The description explaining this Supann Role"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:27
+msgid "Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:28
+#: management/supannRessources/class_supannRessourceSubState.inc:33
+#: management/supannRessources/class_supannRessourceSubState.inc:34
+msgid "SupAnn Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:51
+msgid "Supann Ressource Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:55
+msgid "Sub State Name"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:55
+msgid "The name of the Supann Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:59
+msgid "Sub State Label"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:59
+msgid "The label of the Supann Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:63
+msgid "Sub State Description"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceSubState.inc:63
+msgid "The description explaining this Supann Sub State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:27
+msgid "State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:28
+#: management/supannRessources/class_supannRessourceState.inc:33
+#: management/supannRessources/class_supannRessourceState.inc:34
+msgid "SupAnn State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:58
+msgid "Supann Ressource State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:62
+msgid "State Name"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:62
+msgid "The name of the Supann State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:66
+msgid "State Label"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:66
+msgid "The label of the Supann State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:70
+msgid "State Description"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:70
+msgid "The description explaining this Supann State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:76
+#: management/supannRessources/class_supannRessourceState.inc:80
+msgid "Available Sub States"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourceState.inc:81
+msgid "Select one or more available Sub States for this State"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourcesManagement.inc:37
+#: backend/supann/class_supannConfig.inc:140
+msgid "SupAnn Ressources"
+msgstr ""
+
+#: management/supannRessources/class_supannRessourcesManagement.inc:38
+msgid "Manage SupAnn Ressources objects"
+msgstr ""
+
+#: management/supannRessources/class_supannRessource.inc:26
 msgid "Ressource"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:27
-#: management/supannObjects/class_supannRessource.inc:32
-#: management/supannObjects/class_supannRessource.inc:33
+#: management/supannRessources/class_supannRessource.inc:27
+#: management/supannRessources/class_supannRessource.inc:32
+#: management/supannRessources/class_supannRessource.inc:33
 msgid "SupAnn Ressource"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:48
+#: management/supannRessources/class_supannRessource.inc:48
 msgid "Supann Ressource"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:52
+#: management/supannRessources/class_supannRessource.inc:52
 msgid "Ressource Name"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:52
+#: management/supannRessources/class_supannRessource.inc:52
 msgid "The name of the Supann Ressource"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:56
+#: management/supannRessources/class_supannRessource.inc:56
 msgid "Ressource Label"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:56
+#: management/supannRessources/class_supannRessource.inc:56
 msgid "The label of the Supann Ressource"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:60
+#: management/supannRessources/class_supannRessource.inc:60
 msgid "Ressource Description"
 msgstr ""
 
-#: management/supannObjects/class_supannRessource.inc:60
+#: management/supannRessources/class_supannRessource.inc:60
 msgid "The description explaining this Supann Ressource"
 msgstr ""
 
@@ -1127,6 +1899,10 @@ msgstr ""
 
 #: management/supannStructures/class_supannStructuresManagement.inc:39
 msgid "Manage SupAnn structures"
+msgstr ""
+
+#: management/supannStructures/class_supannStructuresManagement.inc:41
+msgid "Supann"
 msgstr ""
 
 #: management/supannStructures/class_etablissement.inc:34
@@ -1150,17 +1926,7 @@ msgid "Set this establishment as the root one"
 msgstr ""
 
 #: management/supannStructures/class_etablissement.inc:62
-#: management/supannStructures/class_entite.inc:51
-msgid "Name"
-msgstr ""
-
-#: management/supannStructures/class_etablissement.inc:62
 msgid "The name to write in the o attribute for this establishment"
-msgstr ""
-
-#: management/supannStructures/class_etablissement.inc:66
-#: management/supannStructures/class_entite.inc:55
-msgid "Description"
 msgstr ""
 
 #: management/supannStructures/class_etablissement.inc:66
@@ -1250,10 +2016,6 @@ msgstr ""
 msgid "SupAnn Entity Settings"
 msgstr ""
 
-#: management/supannStructures/class_entite.inc:31
-msgid "SupAnn Entity"
-msgstr ""
-
 #: management/supannStructures/class_entite.inc:51
 msgid "The name to write in the ou attribute for this entity"
 msgstr ""
@@ -1294,276 +2056,272 @@ msgstr ""
 msgid "The SupAnn code of this entity"
 msgstr ""
 
-#: management/supannStructures/class_supann.inc:54
-#, php-format
-msgid "Cannot read file: \"%s\""
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:28
+#: backend/supann/class_supannConfig.inc:31
 msgid "SupAnn configuration"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:29
+#: backend/supann/class_supannConfig.inc:32
 msgid "FusionDirectory SupAnn plugin configuration"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:42
-msgid "LDAP tree for supann"
+#: backend/supann/class_supannConfig.inc:45
+msgid "SupAnn top"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:45
+#: backend/supann/class_supannConfig.inc:48
 msgid "SupAnn Structures RDN"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:45
+#: backend/supann/class_supannConfig.inc:48
 msgid "Branch in which SupAnn structures will be stored"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:50
+#: backend/supann/class_supannConfig.inc:53
+msgid "SupAnn Lists RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:53
+msgid "Branch in which SupAnn Lists will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:58
 msgid "SupAnn Objects RDN"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:50
+#: backend/supann/class_supannConfig.inc:58
 msgid "Branch in which SupAnn Objects will be stored"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:55
-msgid "SupAnn Resources RDN"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:55
-msgid "Branch in which SupAnn Ressource Objects will be stored"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:60
-msgid "SupAnn States RDN"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:60
-msgid "Branch in which SupAnn State Objects will be stored"
-msgstr ""
-
 #: backend/supann/class_supannConfig.inc:65
-msgid "SupAnn Sub States RDN"
+msgid "SupAnn main"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:65
-msgid "Branch in which SupAnn SubState Objects will be stored"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:70
+#: backend/supann/class_supannConfig.inc:68
 msgid "Branch in which SupAnn Civility Objects will be stored"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:82
+#: backend/supann/class_supannConfig.inc:73
+msgid "SupAnn Consent RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:73
+msgid "Branch in which SupAnn Consent Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:78
+msgid "SupAnn Population Code RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:78
+msgid "Branch in which SupAnn Population Code Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:83
+msgid "SupAnn Prefix RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:83
+msgid "Branch in which SupAnn Prefix Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:88
+msgid "SupAnn Entite RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:88
+msgid "Branch in which SupAnn Entite Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:98
+msgid "SupAnn Activite RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:98
+msgid "Branch in which SupAnn Activite Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:103
+msgid "SupAnn Corps RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:103
+msgid "Branch in which SupAnn Corps Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:108
+msgid "SupAnn Role RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:108
+msgid "Branch in which SupAnn Role Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:115
+msgid "SupAnn Etudiant"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:118
+msgid "SupAnn Discipline RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:118
+msgid "Branch in which SupAnn Discipline Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:123
+msgid "SupAnn EtuRegimeInscription RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:123
+msgid "Branch in which SupAnn EtuRegimeInscription Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:128
+msgid "SupAnn TypeDiplome RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:128
+msgid "Branch in which SupAnn TypeDiplome Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:133
+msgid "SupAnn Diplome RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:133
+msgid "Branch in which SupAnn Diplome Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:143
+msgid "SupAnn Resources RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:143
+msgid "Branch in which SupAnn Ressource Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:148
+msgid "SupAnn States RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:148
+msgid "Branch in which SupAnn State Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:153
+msgid "SupAnn Sub States RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:153
+msgid "Branch in which SupAnn SubState Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:163
+msgid "SupAnn Prive RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:163
+msgid "Branch in which SupAnn Prive Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:168
+msgid "SupAnn Prive Mail RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:168
+msgid "Branch in which SupAnn Prive Mail Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:173
+msgid "SupAnn Prive Telephone RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:173
+msgid "Branch in which SupAnn Prive Telephone Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:178
+msgid "SupAnn Prive AdressePostale RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:178
+msgid "Branch in which SupAnn Prive Adresse Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:183
+msgid "SupAnn Carte Multi Services RDN"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:183
+msgid "Branch in which SupAnn Carte Multi Services Objects will be stored"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:194
 msgid "SupannRessourceEtatDate integrity"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:82
+#: backend/supann/class_supannConfig.inc:194
 msgid "Perform supannRessourceEtatDate integrity"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:87
+#: backend/supann/class_supannConfig.inc:199
 msgid "SupAnn mail for recovery"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:87
+#: backend/supann/class_supannConfig.inc:199
 msgid ""
 "Allow the use of mail addresses from the personal mail address field from "
 "SupAnn account for password recovery"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:92
+#: backend/supann/class_supannConfig.inc:204
 msgid "Show mailForwardingAddress field"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:92
+#: backend/supann/class_supannConfig.inc:204
 msgid "Show the field mailForwardingAddress as an editable field"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:98
-#: backend/supann/class_supannConfig.inc:120
-#: backend/supann/class_supannConfig.inc:142
-msgid "Custom types and their labels"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:102
-msgid "String that will be stored between {} in supannMailPrive"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:106
-#: backend/supann/class_supannConfig.inc:128
-#: backend/supann/class_supannConfig.inc:150
-#: backend/supann/class_supannConfig.inc:183
-#: backend/supann/class_supannConfig.inc:230
-#: backend/supann/class_supannConfig.inc:314
-#: backend/supann/class_supannConfig.inc:341
-msgid "Label"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:106
-#: backend/supann/class_supannConfig.inc:128
-#: backend/supann/class_supannConfig.inc:150
-#: backend/supann/class_supannConfig.inc:183
-#: backend/supann/class_supannConfig.inc:341
-msgid "Label shown for this type"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:112
-msgid "Custom supannMailPrive types"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:124
-msgid "String that will be stored between {} in supannTelephonePrive"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:134
-msgid "Custom supannTelephonePrive types"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:146
-msgid "String that will be stored between {} in supannAdressePostalePrivee"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:156
-msgid "Custom supannAdressePostalePrivee types"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:163
+#: backend/supann/class_supannConfig.inc:209
 msgid "Amount of days for locking manual locking"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:175
-msgid ""
-"Card types and their labels. Please prefix with {ORIGIN} for non standard "
-"types."
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:179
-msgid "Card type"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:189
-msgid "Card types"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:206
-msgid "Card sources"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:206
-msgid "Multi service card possible sources, with format system@domain"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:214
-msgid "Allowed formats for multiservice cards"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:218
-msgid "Technology"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:218
-msgid "Technology name in uppercase"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:224
-msgid "Encoding"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:224
-msgid "Encoding name in uppercase"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:230
-msgid "Format label"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:239
-msgid "Card formats"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:247
-msgid "Domains for card applications"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:251
-msgid "Option"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:251
-msgid "Attribute option to use, starting with x-"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:257
-msgid "Domain to use"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:265
-msgid "Card application domains"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:274
-#: backend/supann/class_supannConfig.inc:294
-msgid "Main Population Codes"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:278
-msgid "Main Codes Configuration"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:282
-msgid "Prefix"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:282
-msgid "Prefix Of The Main Population Code"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:306
-msgid "Objects which may be used as tag in supannConsentement"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:310
-msgid "Object"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:310
-msgid "Consent object"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:314
-msgid "Label shown for this object"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:320
-msgid "Consent objects"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:333
-msgid "Types which may be used as value in supannConsentement"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:337
-msgid "Consent type"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:347
-msgid "Consent types"
-msgstr ""
-
-#: backend/supann/class_supannConfig.inc:365
+#: backend/supann/class_supannConfig.inc:216
 msgid "Features"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:368
+#: backend/supann/class_supannConfig.inc:219
+msgid "Student Profile"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:219
+msgid "Show Student tab"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:224
+msgid "Employee Profile"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:224
+msgid "Show Employee tab"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:229
 msgid "Show SupAnn status tab"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:373
+#: backend/supann/class_supannConfig.inc:234
 msgid "Show Multiservice card tab"
 msgstr ""
 
-#: backend/supann/class_supannConfig.inc:378
+#: backend/supann/class_supannConfig.inc:239
 msgid "Show France Connect tab"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:244
+msgid "Supann code Population Mode"
+msgstr ""
+
+#: backend/supann/class_supannConfig.inc:244
+msgid "Enable Supann code Population Mode"
 msgstr ""

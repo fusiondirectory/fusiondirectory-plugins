@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -22,35 +22,35 @@ msgid "Tasks Export"
 msgstr ""
 
 #: workflow/tasks/class_exportTask.inc:30
-msgid "Tasks Export Object"
+msgid "Tasks objects Exportation"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:54
+#: workflow/tasks/class_exportTask.inc:56
 msgid "Members to Export"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:57
+#: workflow/tasks/class_exportTask.inc:59
 msgid "Selected Members"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:58
+#: workflow/tasks/class_exportTask.inc:60
 msgid "Users or Groups to export data from."
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:68
+#: workflow/tasks/class_exportTask.inc:67
 msgid "Attributes to Export"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:72
+#: workflow/tasks/class_exportTask.inc:71
 msgid "Attributes"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:72
-msgid "Attributes to export (leave empty for ALL)"
+#: workflow/tasks/class_exportTask.inc:71
+msgid "Attributes to export"
 msgstr ""
 
 #: workflow/tasks/class_exportTask.inc:79
-msgid "Export Settings"
+msgid "Export format"
 msgstr ""
 
 #: workflow/tasks/class_exportTask.inc:82
@@ -66,7 +66,7 @@ msgid "CSV (Comma Separated Values)"
 msgstr ""
 
 #: workflow/tasks/class_exportTask.inc:94
-msgid "Email Notification"
+msgid "Email Notifications"
 msgstr ""
 
 #: workflow/tasks/class_exportTask.inc:97
@@ -77,31 +77,27 @@ msgstr ""
 msgid "Users or Groups to receive the export by email."
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:108
+#: workflow/tasks/class_exportTask.inc:103
 msgid "Sender email address"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:109
+#: workflow/tasks/class_exportTask.inc:104
 msgid "Email address from which the export will be sent"
 msgstr ""
 
-#: workflow/tasks/class_exportTask.inc:189
-#, php-format
-msgid "User has no email address"
-msgstr ""
-
-#: backend/class_exportConfig.inc:26
+#: backend/export/class_exportConfig.inc:26
 msgid "Export"
 msgstr ""
 
-#: backend/class_exportConfig.inc:27 backend/class_exportConfig.inc:39
+#: backend/export/class_exportConfig.inc:27
+#: backend/export/class_exportConfig.inc:39
 msgid "Export Tasks Configuration"
 msgstr ""
 
-#: backend/class_exportConfig.inc:43
+#: backend/export/class_exportConfig.inc:43
 msgid "Attributes name"
 msgstr ""
 
-#: backend/class_exportConfig.inc:43
-msgid "Attributes name in ACL format"
+#: backend/export/class_exportConfig.inc:43
+msgid "Attributes names"
 msgstr ""

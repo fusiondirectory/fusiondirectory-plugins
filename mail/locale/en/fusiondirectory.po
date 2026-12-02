@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -293,16 +293,89 @@ msgstr ""
 msgid "Several users have uid \"%s\". Ignoring this member."
 msgstr ""
 
+#: management/systems/services/smtp/class_serviceSMTP.inc:26
+msgid "SMTP"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:27
+msgid "SMTP service"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:27
+#: management/systems/services/imap/class_serviceIMAP.inc:53
+msgid "Services"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:44
+msgid "Smtp Host"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:47
+msgid "Hostname"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:47
+msgid "Hostname of the smtp server"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:51
+msgid "Port"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:51
+msgid "Port number on which the smtp server should be contacted"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:56
+msgid "Debug"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:56
+msgid "Debug mode"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:63
+msgid "Security"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:66
+msgid "security"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:66
+msgid "Encryption type"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:71
+msgid "Authentification"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:71
+msgid "Authentification mode"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:76
+msgid "User"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:76
+msgid "Authentification user"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:80
+msgid "Password"
+msgstr ""
+
+#: management/systems/services/smtp/class_serviceSMTP.inc:80
+msgid "Authentification password"
+msgstr ""
+
 #: management/systems/services/imap/class_serviceIMAP.inc:52
 msgid "IMAP generic service"
 msgstr ""
 
 #: management/systems/services/imap/class_serviceIMAP.inc:53
 msgid "IMAP"
-msgstr ""
-
-#: management/systems/services/imap/class_serviceIMAP.inc:53
-msgid "Services"
 msgstr ""
 
 #: backend/mail/class_mailPluginConfig.inc:27
@@ -326,37 +399,37 @@ msgid ""
 "Override the user account creation syntax. Default is %PREFIX%%UATTRIB%."
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:54
+#: backend/mail/class_mailPluginConfig.inc:55
 msgid "Group account template"
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:55
+#: backend/mail/class_mailPluginConfig.inc:56
 msgid ""
 "Override the group account creation syntax. Default is %PREFIX%%UATTRIB%."
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:59
+#: backend/mail/class_mailPluginConfig.inc:61
 msgid "Delete mailbox on account deletion"
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:60
+#: backend/mail/class_mailPluginConfig.inc:62
 msgid ""
 "Determines if the mailbox should be removed from your IMAP server after the "
 "account is deleted in LDAP."
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:64
+#: backend/mail/class_mailPluginConfig.inc:66
 msgid "IMAP timeout"
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:65
+#: backend/mail/class_mailPluginConfig.inc:67
 msgid "Sets the connection timeout for imap actions."
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:70
+#: backend/mail/class_mailPluginConfig.inc:72
 msgid "Shared prefix"
 msgstr ""
 
-#: backend/mail/class_mailPluginConfig.inc:71
+#: backend/mail/class_mailPluginConfig.inc:73
 msgid "Prefix to add for mail shared folders."
 msgstr ""

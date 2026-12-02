@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -27,7 +27,7 @@ msgid "Public form which creates objects inside FusionDirectory"
 msgstr ""
 
 #: management/public-forms/class_publicForm.inc:46
-#: include/class_publicFormPage.inc:447
+#: include/class_publicFormPage.inc:435
 msgid "Form"
 msgstr ""
 
@@ -106,26 +106,18 @@ msgid ""
 msgstr ""
 
 #: management/public-forms/class_publicForm.inc:91
-msgid "Locked by default"
-msgstr ""
-
-#: management/public-forms/class_publicForm.inc:91
-msgid "Lock the created user by default"
-msgstr ""
-
-#: management/public-forms/class_publicForm.inc:96
 msgid "Captcha"
 msgstr ""
 
-#: management/public-forms/class_publicForm.inc:96
+#: management/public-forms/class_publicForm.inc:91
 msgid "Add a captcha to the form"
 msgstr ""
 
-#: management/public-forms/class_publicForm.inc:101
+#: management/public-forms/class_publicForm.inc:96
 msgid "Link"
 msgstr ""
 
-#: management/public-forms/class_publicForm.inc:101
+#: management/public-forms/class_publicForm.inc:96
 msgid "Link to the public form as currently saved in the LDAP"
 msgstr ""
 
@@ -220,34 +212,34 @@ msgstr ""
 msgid "Could not find any invitation matching registration with token \"%s\""
 msgstr ""
 
-#: include/class_publicFormPage.inc:160
+#: include/class_publicFormPage.inc:158
 msgid "Form name or token missing from URL"
 msgstr ""
 
-#: include/class_publicFormPage.inc:163
+#: include/class_publicFormPage.inc:161
 #, php-format
 msgid "Form \"%s\" could not be found"
 msgstr ""
 
-#: include/class_publicFormPage.inc:165
+#: include/class_publicFormPage.inc:163
 #, php-format
 msgid "Found several forms named \"%s\""
 msgstr ""
 
-#: include/class_publicFormPage.inc:180
+#: include/class_publicFormPage.inc:178
 #, php-format
 msgid "Form \"%s\" is private and requires an invitation"
 msgstr ""
 
-#: include/class_publicFormPage.inc:248
+#: include/class_publicFormPage.inc:246
 msgid "Captcha code was wrong!"
 msgstr ""
 
-#: include/class_publicFormPage.inc:256
+#: include/class_publicFormPage.inc:254
 msgid "You need to accept the terms of service to continue!"
 msgstr ""
 
-#: include/class_publicFormPage.inc:445
+#: include/class_publicFormPage.inc:433
 #, php-format
 msgid "Form - %s"
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FusionDirectory VERSION\n"
 "Report-Msgid-Bugs-To: bugs@fusiondirectory.org\n"
-"POT-Creation-Date: 2026-05-20 19:37+0200\n"
+"POT-Creation-Date: 2026-12-02 11:11+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FusionDirectory project <contact@fusiondirectory.org>\n"
 "Language-Team: English\n"
@@ -26,82 +26,76 @@ msgid "Tasks Life Cycle Object"
 msgstr ""
 
 #: workflow/tasks/class_lifeCycleTask.inc:59
-msgid ""
-"We recommend the task redundancy to be set to daily, and the case New "
-"Members Only to be unpicked"
-msgstr ""
-
-#: workflow/tasks/class_lifeCycleTask.inc:70
 msgid "Future resources details"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:73
-#: workflow/tasks/class_lifeCycleTask.inc:95
+#: workflow/tasks/class_lifeCycleTask.inc:62
+#: workflow/tasks/class_lifeCycleTask.inc:83
 msgid "Resource"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:73
-#: workflow/tasks/class_lifeCycleTask.inc:95
+#: workflow/tasks/class_lifeCycleTask.inc:62
+#: workflow/tasks/class_lifeCycleTask.inc:83
 msgid "Supann resources or Regex"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:77
-#: workflow/tasks/class_lifeCycleTask.inc:99
-msgid "State"
+#: workflow/tasks/class_lifeCycleTask.inc:66
+#: workflow/tasks/class_lifeCycleTask.inc:87
+msgid "Status"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:77
-#: workflow/tasks/class_lifeCycleTask.inc:99
+#: workflow/tasks/class_lifeCycleTask.inc:66
+#: workflow/tasks/class_lifeCycleTask.inc:87
 msgid "Resource state"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:81
-#: workflow/tasks/class_lifeCycleTask.inc:103
-msgid "Sub state"
+#: workflow/tasks/class_lifeCycleTask.inc:70
+#: workflow/tasks/class_lifeCycleTask.inc:91
+msgid "Substatus"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:81
-#: workflow/tasks/class_lifeCycleTask.inc:103
+#: workflow/tasks/class_lifeCycleTask.inc:70
+#: workflow/tasks/class_lifeCycleTask.inc:91
 msgid "Resource sub state"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:85
+#: workflow/tasks/class_lifeCycleTask.inc:74
 msgid "Extra days to add"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:85
+#: workflow/tasks/class_lifeCycleTask.inc:74
 msgid "Extra days to be added after today"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:92
+#: workflow/tasks/class_lifeCycleTask.inc:80
 msgid "Current resources details"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:109
+#: workflow/tasks/class_lifeCycleTask.inc:97
 msgid "Regex Pattern Configuration"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:113
-#: workflow/tasks/class_lifeCycleTask.inc:232
+#: workflow/tasks/class_lifeCycleTask.inc:101
+#: workflow/tasks/class_lifeCycleTask.inc:219
 msgid "Regex Pattern"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:113
+#: workflow/tasks/class_lifeCycleTask.inc:101
 msgid ""
 "Pattern to match supannRessource name (e.g., \"COMPTE\" or \"MAIL\"). This "
 "pattern is used when \"Regex Pattern\" is selected as a resource type. It "
 "does not filter by state or sub-state."
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:120
+#: workflow/tasks/class_lifeCycleTask.inc:108
 msgid "Automatic Account Closure"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:124
+#: workflow/tasks/class_lifeCycleTask.inc:112
 msgid "Enable Account Closure"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:125
+#: workflow/tasks/class_lifeCycleTask.inc:113
 msgid ""
 "If ticked, the account will be locked if all \"Current Resources\" (either "
 "the single selected resource, or all resources matching the \"Regex "
@@ -110,18 +104,18 @@ msgid ""
 "are \"Active\" (A)."
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:133
+#: workflow/tasks/class_lifeCycleTask.inc:121
 msgid "Recipients Users and/or Groups"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:137
+#: workflow/tasks/class_lifeCycleTask.inc:125
 msgid "Members"
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:137
+#: workflow/tasks/class_lifeCycleTask.inc:125
 msgid "Users or groups to assign to this task."
 msgstr ""
 
-#: workflow/tasks/class_lifeCycleTask.inc:167
+#: workflow/tasks/class_lifeCycleTask.inc:154
 msgid "The plugin Supann does not seem to be installed !"
 msgstr ""
