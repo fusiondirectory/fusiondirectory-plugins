@@ -42,8 +42,10 @@ class supannStudentManagement extends management
         'plManages'     => [
           'supannDiplome',
           'supannDiscipline',
+          'supannEtuEtape',
+          'supannEtuElementPedagogique',
           'supannEtuRegimeInscription',
-          'supannTypeDiplome'
+          'supannTypeDiplome',
           ]
         ];
   }
