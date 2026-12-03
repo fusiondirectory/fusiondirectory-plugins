@@ -184,6 +184,16 @@ class supannConfig extends simplePlugin
               'fdSupannCMSRDN', TRUE,
               'ou=cms,ou=supannobjects'
           ),
+          new StringAttribute(
+            _('SupAnn EtuEtape RDN'), _('Branch in which SupAnn EtuEtape Objects will be stored'),
+            'fdSupannEtuEtapeRDN', TRUE,
+            'ou=etuEtape,ou=supannlists'
+          ),
+          new StringAttribute(
+            _('SupAnn EtuElementPedagogique RDN'), _('Branch in which SupAnn EtuElementPedagogique Objects will be stored'),
+            'fdSupannEtuElementPedagogiqueRDN', TRUE,
+            'ou=etuElementPedagogique,ou=supannlists'
+          ),
          ],
        ],
       'main' => [

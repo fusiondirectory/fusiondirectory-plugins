@@ -317,6 +317,22 @@ attributetype ( 1.3.6.1.4.1.38414.17.1.47 NAME 'fdSupannCMSRDN'
   SYNTAX 1.3.6.1.4.1.1466.115.121.1.26
   SINGLE-VALUE)
 
+# New attribute for SupAnn EtuEtape RDN
+attributetype ( 1.3.6.1.4.1.38414.17.1.48 NAME 'fdSupannEtuEtapeRDN'
+  DESC 'FusionDirectory - SupAnn EtuEtape RDN'
+  EQUALITY caseExactIA5Match
+  SUBSTR caseExactIA5SubstringsMatch
+  SYNTAX 1.3.6.1.4.1.1466.115.121.1.26
+  SINGLE-VALUE)
+
+# New attribute for SupAnn EtuElementPedagogique RDN
+attributetype ( 1.3.6.1.4.1.38414.17.1.49 NAME 'fdSupannEtuElementPedagogiqueRDN'
+  DESC 'FusionDirectory - SupAnn EtuElementPedagogique RDN'
+  EQUALITY caseExactIA5Match
+  SUBSTR caseExactIA5SubstringsMatch
+  SYNTAX 1.3.6.1.4.1.1466.115.121.1.26
+  SINGLE-VALUE)
+
 # Deprecated for next release, they are now migrated to supannObjects
 attributetype ( 1.3.6.1.4.1.38414.17.1.3 NAME 'fdSupannRessourceSubStates'
   DESC 'FusionDirectory - SupAnn supannRessourceEtatDate allowed substates - format state:substate'
@@ -375,7 +391,7 @@ objectclass ( 1.3.6.1.4.1.38414.17.2.1 NAME 'fdSupannPluginConf'
     fdSupannCorpsRDN $ fdSupannDisciplineRDN $ fdSupannEntiteRDN $ fdSupannEtablissementRDN $
     fdSupannEtuRegimeInscriptionRDN $ fdSupannRoleRDN $ fdSupannTypeDiplomeRDN $ fdSupannDiplomeRDN $
     fdSupannPrefixRDN $ fdSupannPriveRDN $ fdSupannPriveMailRDN $ fdSupannPriveTelephoneRDN $
-    fdSupannPriveAdressePostaleRDN $ fdSupannCMSRDN $
+    fdSupannPriveAdressePostaleRDN $ fdSupannCMSRDN $ fdSupannEtuEtapeRDN $ fdSupannEtuElementPedagogiqueRDN $
     fdSupannPasswordRecovery $
     fdSupannCMSTypes $ fdSupannCMSSources $ fdSupannCMSFormats $ fdSupannCMSAppDomains $
     fdSupannConsentementObjects $ fdSupannConsentementTypes $ fdSupannShowMailForwardingAddress $
