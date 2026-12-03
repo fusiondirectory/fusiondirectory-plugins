@@ -89,6 +89,8 @@ class supannPrefix extends simplePlugin
               'supannDiscipline',
               'supannEntite',
               'supannEtablissement',
+              'supannEtuEtape',
+              'supannEtuElementPedagogique',
               'supannEtuRegimeInscription',
               'supannRole',
               'supannTypeDiplome'
@@ -115,6 +117,8 @@ class supannPrefix extends simplePlugin
               'Discipline',
               'Entite',
               'Etablissement',
+              'EtuEtape',
+              'EtuElementPedagogique',
               'EtuRegimeInscription',
               'Role',
               'TypeDiplome'
