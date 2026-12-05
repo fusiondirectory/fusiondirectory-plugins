@@ -45,7 +45,16 @@ class SupannOrderedArrayAttribute extends OrderedArrayAttribute
         if ($append) {
           $newValues = array_unique(array_merge($this->plugin->attributesAccess[$ldapName]->getValue(), array_values($array)));
         } else {
-          $newValues = array_values($array);
+            $newValues = array_values($array);
+        }
+
+        // Workaround if supannEtuInscription == 0 then we empty it
+        // array variable is [0] => "0" when we remove all supannEtuInscription
+        // array_values return 0
+        if (isset($newValues[0])) {
+          if ($newValues[0] == 0) {
+            $newValues = [];
+          }
         }
 
         // Workaround if supannEtuInscription == 0 then we empty it

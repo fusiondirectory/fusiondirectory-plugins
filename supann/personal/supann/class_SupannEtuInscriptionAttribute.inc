@@ -69,6 +69,11 @@ class SupannEtuInscriptionAttribute extends SupannCompositeAttribute
         _('educational element'), _('supannEtuElementPedagogique - Generic description of the content of education with a high level of granularity'),
         'supannEtuElementPedagogique_eltpedago', FALSE, 'etuelementpedagogique'
       ),
+      new GeneralizedTimeDateAttribute(
+        _('End scolarity'), _('date of the end of the scolarity'),
+        'supannEtuDateFin_datefin', FALSE,
+        ''
+      ),
     ];
     parent::__construct($description, $ldapName, $attributes, $acl, $label);
 
@@ -203,6 +208,11 @@ class SupannEtuInscriptionAttribute extends SupannCompositeAttribute
     }
     if ($values[3] == '{INCONNU}') {
       $values[3] = '';
+    }
+
+    // Always hide supannEtuDateFin info
+    if ($values[10]) {
+      $values[10] = '';
     }
 
     return $values;
