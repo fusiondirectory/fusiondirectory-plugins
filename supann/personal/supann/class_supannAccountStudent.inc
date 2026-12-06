@@ -188,16 +188,16 @@ class supannAccountStudent extends simplePlugin
     // Add supannEtuDateFin at the end of all supannEtuInscription
     $supannEtuInscriptionText = $this->attributesAccess['supannEtuInscription']->getValue();
     if (isset($supannEtuInscriptionText)) {
-      $values= [];
+      $values = [];
       foreach ($supannEtuInscriptionText as $inscription) {
         if (str_contains($inscription, 'datefin')) {
-          if($supannEtuDateFinText != '') {
+          if ($supannEtuDateFinText != '') {
             $values[] = preg_replace('/\[datefin=.*?\]/', "[datefin=$supannEtuDateFinText]", $inscription);
           } else {
             $values[] = preg_replace('/\[datefin=.*?\]/', '', $inscription);
           }
         } else {
-          if($supannEtuDateFinText != '') {
+          if ($supannEtuDateFinText != '') {
             $values[] = $inscription . "[datefin=$supannEtuDateFinText]";
           } else {
             $values[] = $inscription;
