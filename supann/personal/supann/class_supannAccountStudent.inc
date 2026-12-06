@@ -180,6 +180,33 @@ class supannAccountStudent extends simplePlugin
 
   protected function prepare_save (): array
   {
+    // Get supannEtaDateFin and convert it to GeneralizedTime
+    $supannEtuDateFinText    = $this->attributesAccess['supannEtuDateFin']->computeLdapValue();
+
+    // Add supannEtuDateFin in the ldap process because the FusionDirectory doesn' manage it
+    // If supannEtuDateFin is set and supannEtuInscription is also set
+    // Add supannEtuDateFin at the end of all supannEtuInscription
+    $supannEtuInscriptionText = $this->attributesAccess['supannEtuInscription']->getValue();
+    if (isset($supannEtuInscriptionText)) {
+      $values = [];
+      foreach ($supannEtuInscriptionText as $inscription) {
+        if (str_contains($inscription, 'datefin')) {
+          if ($supannEtuDateFinText != '') {
+            $values[] = preg_replace('/\[datefin=.*?\]/', "[datefin=$supannEtuDateFinText]", $inscription);
+          } else {
+            $values[] = preg_replace('/\[datefin=.*?\]/', '', $inscription);
+          }
+        } else {
+          if ($supannEtuDateFinText != '') {
+            $values[] = $inscription . "[datefin=$supannEtuDateFinText]";
+          } else {
+            $values[] = $inscription;
+          }
+        }
+      }
+      $this->attributesAccess['supannEtuInscription']->setValue($values);
+    }
+
     $this->attributesAccess['supannEtuInscription']->supannPrepareSave();
     return parent::prepare_save();
   }
