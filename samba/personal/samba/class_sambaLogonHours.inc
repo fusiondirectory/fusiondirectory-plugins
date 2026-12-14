@@ -110,7 +110,7 @@ class sambaLogonHours implements FusionDirectoryDialog
     $smarty->assign("Matrix", $this->Matrix);
     $smarty->assign("Days",   $week_days);
     $smarty->assign("Hours",  $hours);
-    return $smarty->fetch(get_template_path("sambaLogonHours.tpl", TRUE, dirname(__FILE__)));
+    return $smarty->fetch(get_template_path("samba/sambaLogonHours.tpl"));
   }
 
   public function save ()

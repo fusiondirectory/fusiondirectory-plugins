@@ -511,7 +511,7 @@ class mailMethod
       /* If no local delivery is wanted, tell the script to discard the mail */
       $smarty->assign('dropownmail', is_integer(strpos($gosaMailDeliveryMode, "I")));
 
-      $script = $smarty->fetch(get_template_path('mail-methods/sieve_script.tpl', TRUE, dirname(__FILE__)));
+      $script = $smarty->fetch(get_template_path('mail/sieve_script.tpl'));
     } else {
       $script = '';
     }

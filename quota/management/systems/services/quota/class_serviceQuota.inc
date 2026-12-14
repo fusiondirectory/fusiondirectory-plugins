@@ -37,7 +37,7 @@ class serviceQuota extends simpleService
   {
     return [
       'main' => [
-        'template'  => get_template_path('service_quota_parameters.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('quota/service_quota_parameters.tpl'),
         'name'      => _('Shares'),
         'attrs'     => [
           new OrderedArrayAttribute(

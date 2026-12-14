@@ -360,7 +360,7 @@ class sudoOption extends simplePlugin
         'attrs' => [
           new UsedOptionAttribute(_('Used sudo role options'), 'sudoOption')
         ],
-        'template' => get_template_path('usedoptions_section.tpl', TRUE, dirname(__FILE__))
+        'template' => get_template_path('sudo/usedoptions_section.tpl')
       ],
     ];
   }

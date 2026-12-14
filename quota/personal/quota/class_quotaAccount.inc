@@ -117,7 +117,7 @@ class quotaAccount extends simplePlugin
   {
     return [
       'main' => [
-        'template'  => get_template_path('quota_section.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('quota/quota_section.tpl'),
         'class'     => ['fullwidth'],
         'name'      => _('Quota information'),
         'icon'      => 'geticon.php?context=applications&icon=quota&size=16',

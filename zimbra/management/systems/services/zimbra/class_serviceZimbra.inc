@@ -86,7 +86,7 @@ class serviceZimbra extends simpleMailMethodService
         ]
       ],
       'domains' => [
-        'template'  => get_template_path('zimbra_domains.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('zimbra/zimbra_domains.tpl', TRUE, dirname(__FILE__)),
         'name'      => _('Domains'),
         'class'     => ['fullwidth'],
         'attrs'     => [

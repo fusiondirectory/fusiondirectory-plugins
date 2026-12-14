@@ -539,7 +539,7 @@ class reminderFrontEnd extends standAlonePage
     $smarty->assign('error', $error);
     $smarty->assign('taskName', $this->task['name']);
     $smarty->assign('token', $this->token);
-    $smarty->display(get_template_path('taskReminder.tpl'));
+    $smarty->display(get_template_path('user-reminder/taskReminder.tpl'));
   }
 
   /**

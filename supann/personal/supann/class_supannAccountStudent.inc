@@ -73,7 +73,7 @@ class supannAccountStudent extends simplePlugin
       'student2' => [
         'name'      => _('Student registrations'),
         'class'     => ['fullwidth'],
-        'template'  => get_template_path('student_subscription.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('supann/student_subscription.tpl'),
         'attrs'     => [
           /* These attributes are handled by the SupannEtuInscriptionAttribute */
           new HiddenAttribute('supannEtuAnneeInscription'),

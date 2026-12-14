@@ -111,6 +111,6 @@ class invitationPage extends standAlonePage
     $smarty->assign('activated',    $this->activated);
     $smarty->assign('token',        $this->token);
 
-    $smarty->display(get_template_path('invitation.tpl'));
+    $smarty->display(get_template_path('invitations/invitation.tpl'));
   }
 }
