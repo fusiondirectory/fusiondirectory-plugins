@@ -82,6 +82,7 @@ class webauthnAccount extends simplePlugin
         }
       } catch (Throwable $ex) {
         session::un_set('WebauthnChallenge');
+        session::un_set('WebauthnUserHandle');
         $return           = new stdClass();
         $return->success  = FALSE;
         $return->msg      = $ex->getMessage();
@@ -104,31 +105,65 @@ class webauthnAccount extends simplePlugin
 
     // new Instance of the server library.
     // make sure that $rpId is the domain name.
-    if (!empty($_SERVER['HTTP_X_FORWARDED_HOST'])) {
-      $host = $_SERVER['HTTP_X_FORWARDED_HOST'];
-    } else {
-      $host = $_SERVER['SERVER_NAME'];
+    $rpId = $config->get_cfg_value('WebauthnRpId', '');
+    if ($rpId === '') {
+      if (!empty($_SERVER['HTTP_X_FORWARDED_HOST'])) {
+        $rpId = $_SERVER['HTTP_X_FORWARDED_HOST'];
+      } else {
+        $rpId = $_SERVER['SERVER_NAME'];
+      }
     }
-    $WebAuthn = new WebAuthn\WebAuthn('FusionDirectory', $host, $formats);
+    $WebAuthn = new WebAuthn\WebAuthn('FusionDirectory', $rpId, $formats);
 
     return $WebAuthn;
   }
 
+  /* Value stored as the user handle in new registrations, from the attribute
+   * named by WebauthnUserHandle. The authenticator writes the user handle
+   * into the credential at creation, and the user handle never changes
+   * afterwards. */
+  static protected function getUserHandle (): string
+  {
+    global $config, $ui;
+
+    $handleAttr = $config->get_cfg_value('WebauthnUserHandle', 'dn');
+
+    if ($handleAttr === 'dn') {
+      return $ui->dn;
+    }
+
+    $ldap = $config->get_ldap_link();
+    $ldap->cat($ui->dn, [$handleAttr]);
+    $attrs = $ldap->fetch();
+    if (!$attrs || empty($attrs[$handleAttr][0])) {
+      throw new FusionDirectoryException(sprintf(_('Could not read attribute %s from the user entry'), $handleAttr));
+    }
+
+    return $attrs[$handleAttr][0];
+  }
+
   protected function getCreateArgs ()
   {
-    global $ui;
+    global $config, $ui;
 
     $WebAuthn = static::initWebAuthnObject();
 
-    $createArgs = $WebAuthn->getCreateArgs($ui->dn, $ui->uid, $ui->cn, 20, FALSE);
+    $userHandle       = static::getUserHandle();
+    $residentKey      = ($config->get_cfg_value('WebauthnResidentKey', 'FALSE') === 'TRUE');
+    $userVerification = $config->get_cfg_value('WebauthnUserVerification', 'preferred');
+
+    $createArgs = $WebAuthn->getCreateArgs($userHandle, $ui->uid, $ui->cn, 20, $residentKey, $userVerification);
 
     session::set('WebauthnChallenge', $WebAuthn->getChallenge());
+    session::set('WebauthnUserHandle', $userHandle);
 
     return $createArgs;
   }
 
   protected function processCreate ()
   {
+    global $config;
+
     $WebAuthn = static::initWebAuthnObject();
 
     $post = trim(file_get_contents('php://input'));
@@ -138,8 +173,13 @@ class webauthnAccount extends simplePlugin
     $clientDataJSON     = base64_decode($post->clientDataJSON);
     $attestationObject  = base64_decode($post->attestationObject);
     $challenge          = session::get('WebauthnChallenge');
+    $requireUV          = ($config->get_cfg_value('WebauthnUserVerification', 'preferred') === 'required');
 
-    $data = $WebAuthn->processCreate($clientDataJSON, $attestationObject, $challenge);
+    $data = $WebAuthn->processCreate($clientDataJSON, $attestationObject, $challenge, $requireUV);
+
+    /* Ceremony context that the lbuchs result does not carry */
+    $data->userHandle = session::get('WebauthnUserHandle');
+    $data->transports = ($post->transports ?? NULL);
 
     $this->attributesAccess['fdWebauthnRegistrations']->addRegistration(static::serializeRegistration($data));
 
@@ -148,6 +188,7 @@ class webauthnAccount extends simplePlugin
     $return->msg      = 'Registration Success! ' . count($this->fdWebauthnRegistrations) . ' registrations.';
 
     session::un_set('WebauthnChallenge');
+    session::un_set('WebauthnUserHandle');
 
     return $return;
   }
@@ -155,10 +196,10 @@ class webauthnAccount extends simplePlugin
   static public function serializeRegistration ($data): string
   {
     $safeData = [];
-    foreach (['rpId','credentialPublicKey','certificateChain','certificate','certificateIssuer','certificateSubject','signatureCounter'] as $stringField) {
+    foreach (['rpId','credentialPublicKey','certificateChain','certificate','certificateIssuer','certificateSubject','signatureCounter','transports'] as $stringField) {
       $safeData[$stringField] = $data->$stringField;
     }
-    foreach (['credentialId','AAGUID'] as $binField) {
+    foreach (['credentialId','AAGUID','userHandle'] as $binField) {
       // base64 encode binary fields
       $safeData[$binField] = base64_encode($data->$binField);
     }
@@ -169,8 +210,11 @@ class webauthnAccount extends simplePlugin
   static public function unserializeRegistration (string $json): array
   {
     $data = json_decode($json, TRUE);
-    foreach (['credentialId','AAGUID'] as $binField) {
-      $data[$binField] = base64_decode($data[$binField]);
+    foreach (['credentialId','AAGUID','userHandle'] as $binField) {
+      // registrations created before userHandle was recorded lack the field
+      if (isset($data[$binField])) {
+        $data[$binField] = base64_decode($data[$binField]);
+      }
     }
 
     return $data;

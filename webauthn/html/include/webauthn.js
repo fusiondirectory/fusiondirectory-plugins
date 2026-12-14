@@ -37,7 +37,8 @@ function webauthnNewRegistration()
     // convert to base64
     return {
       clientDataJSON: cred.response.clientDataJSON  ? arrayBufferToBase64(cred.response.clientDataJSON) : null,
-      attestationObject: cred.response.attestationObject ? arrayBufferToBase64(cred.response.attestationObject) : null
+      attestationObject: cred.response.attestationObject ? arrayBufferToBase64(cred.response.attestationObject) : null,
+      transports: cred.response.getTransports ? cred.response.getTransports() : null
     };
   }).then(JSON.stringify).then(function(AuthenticatorAttestationResponse) {
     // transfer to server
