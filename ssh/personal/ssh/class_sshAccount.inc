@@ -22,7 +22,7 @@
 class SSHPublicKeyAttribute extends FileTextAreaAttribute
 {
   /* cache for key extracted information */
-  protected $format = '/^([-[:alnum:]=",.]+\s+)?(disabled-)?(ssh-(dss|rsa|ed25519)|ecdsa-sha2-nistp\d{3}|ecdsa-sk|ed25519-sk)\s+([[:alnum:]+\/.=]+)(\s+([[:graph:][:space:]]+))?\s*$/';
+  protected $format = '/^([-[:alnum:]=",.]+\s+)?(disabled-)?(ssh-(dss|rsa|ed25519|mldsa44-ed25519)|ecdsa-sha2-nistp\d{3}|sk-(?:ssh-ed25519|ecdsa-sha2-nistp256)@openssh\.com|ecdsa-sk|ed25519-sk)\s+([[:alnum:]+\/.=]+)(\s+([[:graph:][:space:]]+))?\s*$/';
 
   function getArrayValue (): array
   {
@@ -39,10 +39,15 @@ class SSHPublicKeyAttribute extends FileTextAreaAttribute
         case 'ssh-ed25519':
           $type = 'Ed25519';
           break;
+        case 'ssh-mldsa44-ed25519':
+          $type = 'ML-DSA-44-Ed25519';
+          break;
         case 'ed25519-sk':
+        case 'sk-ssh-ed25519@openssh.com':
           $type = 'Ed25519-SK';
           break;
         case 'ecdsa-sk':
+        case 'sk-ecdsa-sha2-nistp256@openssh.com':
           $type = 'ECDSA-SK';
           break;
         default:
