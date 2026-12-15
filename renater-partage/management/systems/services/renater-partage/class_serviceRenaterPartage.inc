@@ -51,7 +51,7 @@ class serviceRenaterPartage extends simpleMailMethodService
         ]
       ],
       'domains' => [
-        'template'  => get_template_path('renater_domains.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('renater-partage/renater_domains.tpl'),
         'name'      => _('Domains'),
         'class'     => ['fullwidth'],
         'attrs'     => [

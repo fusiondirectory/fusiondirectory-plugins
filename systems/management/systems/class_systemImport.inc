@@ -36,7 +36,7 @@ class systemImport extends simplePlugin
   {
     return [
       'import' => [
-        'template'  => get_template_path('server_import.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('systems/server_import.tpl'),
         'name'      => _('Import'),
         'attrs'     => [
           new BaseSelectorAttribute(get_ou('workstationRDN')),

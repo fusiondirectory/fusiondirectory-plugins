@@ -37,7 +37,7 @@ class serviceShare extends simpleService
   {
     return [
       'main' => [
-        'template'  => get_template_path('service_share.tpl', TRUE, dirname(__FILE__)),
+        'template'  => get_template_path('systems/service_share.tpl'),
         'name'      => _('Shares'),
         'class'     => ['fullwidth'],
         'attrs'     => [
