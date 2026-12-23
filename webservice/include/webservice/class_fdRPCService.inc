@@ -180,6 +180,17 @@ class fdRPCService
           static::authenticateHeader(_('Account expired. Please contact your system administrator!'));
         }
 
+        /* API password authentication must not bypass configured second factors.
+         * The interactive login flow checks these methods after LDAP authentication. */
+        foreach (['SecondFactorWebAuthn', 'SecondFactorTotp', 'SecondFactorRecoveryCode'] as $secondFactorMethod) {
+          if (!class_available($secondFactorMethod)) {
+            continue;
+          }
+          if ($secondFactorMethod::hasSecondFactor()) {
+            static::authenticateHeader(_('Second factor authentication is required. API password authentication is not allowed.'));
+          }
+        }
+
         session::global_set('LOGIN', TRUE);
         session::global_set('ui',     $ui);
         session::global_set('plist',  $plist);
