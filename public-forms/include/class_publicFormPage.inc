@@ -21,8 +21,6 @@
 class publicFormPage extends standAlonePage
 {
   protected $form;
-  protected $registration;
-  protected $invitation;
   protected $template;
   protected $done;
   protected $request;
@@ -45,8 +43,6 @@ class publicFormPage extends standAlonePage
   function reset ()
   {
     unset($this->form);
-    unset($this->registration);
-    unset($this->invitation);
     unset($this->template);
     $this->done = FALSE;
   }
@@ -71,67 +67,13 @@ class publicFormPage extends standAlonePage
   protected function fetchForm ()
   {
     global $config;
+    $forms = [];
+    $formName = '';
 
     if (isset($_GET['token'])) {
       if (isset($_GET['form'])) {
         throw new FusionDirectoryException(_('Invalid link, both token and form are provided'));
       }
-      $registrations = objects::ls(
-        'registration',
-        [
-          'dn'                         => 'raw',
-          'fdRegistrationEmailAddress' => 1,
-          'fdRegistrationInvitationDN' => 1,
-          'fdRegistrationState'        => 1,
-        ],
-        NULL,
-        '(fdRegistrationToken=' . ldap_escape_f($_GET['token']) . ')'
-      );
-      if (count($registrations) <= 0) {
-        throw new FusionDirectoryException(sprintf(_('Could not find any invitation matching token "%s"'), $_GET['token']));
-      } elseif (count($registrations) > 1) {
-        throw new FusionDirectoryException(sprintf(_('Found several invitations matching token "%s"'), $_GET['token']));
-      }
-      $this->registration = reset($registrations);
-      if (empty($this->registration['fdRegistrationInvitationDN'])) {
-        throw new FusionDirectoryException(sprintf(_('The invitation matching token "%s" does not exist anymore'), $_GET['token']));
-      }
-      $invitations = objects::ls(
-        'invitation',
-        [
-          'dn'                 => 'raw',
-          'fdInvitationFormDN' => 1
-        ],
-        $this->registration['fdRegistrationInvitationDN'],
-        '', FALSE, 'base'
-      );
-      if (count($invitations) <= 0) {
-        throw new FusionDirectoryException(sprintf(_('Could not find any invitation matching registration with token "%s"'), $_GET['token']));
-      } elseif (count($invitations) > 1) {
-        throw new FusionDirectoryException(sprintf(_('Found several invitations matching token "%s"'), $_GET['token']));
-      }
-      $this->invitation = reset($invitations);
-      /* Search for the form object */
-      $forms = objects::ls(
-        'publicForm',
-        [
-          'dn'                            => 'raw',
-          'cn'                            => 1,
-          'fdPublicFormTitle'             => 1,
-          'fdPublicFormText'              => 1,
-          'fdPublicFormFinalText'         => 1,
-          'fdPublicFormTemplateType'      => 1,
-          'fdPublicFormTemplateDN'        => 1,
-          'fdPublicFormPrivate'           => 1,
-          'fdPublicFormCreationBase'      => 1,
-          'fdPublicFormTosUrl'            => 1,
-          'fdPublicFormCaptcha'           => 1,
-          'fdPublicFormAlteredAttributes' => '*',
-        ],
-        $this->invitation['fdInvitationFormDN'],
-        '', FALSE, 'base'
-      );
-      $formName = $this->invitation['fdInvitationFormDN'];
     } elseif (isset($_GET['form'])) {
       /* Search for the form object */
       $forms = objects::ls(
@@ -163,23 +105,6 @@ class publicFormPage extends standAlonePage
       throw new FusionDirectoryException(sprintf(_('Found several forms named "%s"'), $formName));
     }
     $this->form = reset($forms);
-
-    // Verify if usage of private forms are allowed without invitation plugins
-    $allowPrivateFormUsage = $config->get_cfg_value('PublicFormAllowPrivateFormWithoutInvitations');
-
-    if ($allowPrivateFormUsage !== 'TRUE') {
-
-      if (isset($this->registration)) {
-        /* We wait for form to be fetched so that form name is shown even if invitation is unusable */
-        invitationPage::checkToken($this->registration);
-      }
-      if (!isset($this->registration) && isset($this->form['fdPublicFormPrivate']) && ($this->form['fdPublicFormPrivate'] == 'TRUE')) {
-        // Private form and no token
-        throw new FusionDirectoryException(sprintf(_('Form "%s" is private and requires an invitation'), $this->form['cn']));
-      }
-    }
-
-
   }
 
   protected function prepareTemplateObject ()
@@ -273,17 +198,6 @@ class publicFormPage extends standAlonePage
 
     if (empty($errors)) {
       $this->done = TRUE;
-      if (isset($this->registration)) {
-        $tabObject = objects::open($this->registration['dn'], 'registration');
-        $baseObject = $tabObject->getBaseObject();
-
-        $baseObject->fdRegistrationUserDN = $userTabObject->dn;
-        $baseObject->fdRegistrationState  = 'filled';
-        $baseObject->fdRegistrationLastChange = date('c') . '|' . $ui->dn;
-
-        $messages = $tabObject->save();
-        msg_dialog::displayChecks($messages);
-      }
     } else {
       msg_dialog::displayChecks($errors);
       $this->template->reset();
@@ -325,13 +239,6 @@ class publicFormPage extends standAlonePage
   protected function getPrefilledValues ($values = [])
   {
     $values = $this->processPrefilledPrivateFormValues();
-    if (isset($this->registration['fdRegistrationEmailAddress']) && !isset($values['mailAccount']['mail'])) {
-      /* Fill email field with target email if empty */
-      if (!isset($values['mailAccount'])) {
-        $values['mailAccount'] = [];
-      }
-      $values['mailAccount']['mail'] = $this->registration['fdRegistrationEmailAddress'];
-    }
 
     return $values;
   }
