@@ -161,14 +161,6 @@ type          = PO
 minimum_perc  = 0
 resource_name = gpg
 
-[o:fusiondirectory:p:FusionDirectory:r:invitations]
-file_filter   = invitations/locale/<lang>/fusiondirectory.po
-source_file   = invitations/locale/en/fusiondirectory.po
-source_lang   = en
-type          = PO
-minimum_perc  = 0
-resource_name = invitations
-
 [o:fusiondirectory:p:FusionDirectory:r:ipam]
 file_filter   = ipam/locale/<lang>/fusiondirectory.po
 source_file   = ipam/locale/en/fusiondirectory.po
